@@ -1,0 +1,1188 @@
+/home/joseph/gym-pybullet-drones/gym_pybullet_drones/envs/BaseAviary.py:7: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+pybullet build time: Apr 29 2026 14:21:07
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+/home/joseph/.conda/envs/ml_env_py312/lib/python3.12/site-packages/gymnasium/spaces/box.py:236: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/joseph/.conda/envs/ml_env_py312/lib/python3.12/site-packages/gymnasium/spaces/box.py:306: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+total_steps=10000000  gui=False  device=cpu
+update=   10  steps=  10240  ep_ret= -267.32  succ=0.00  a_loss=-0.0071  c_loss=0.4806  ent=2.1568  t=0.7m
+update=   20  steps=  20480  ep_ret=  -38.60  succ=0.00  a_loss=-0.0053  c_loss=0.0547  ent=2.1568  t=1.3m
+update=   30  steps=  30720  ep_ret= -194.38  succ=0.00  a_loss=-0.0047  c_loss=0.4104  ent=2.1568  t=2.0m
+update=   40  steps=  40960  ep_ret= -281.62  succ=0.05  a_loss=-0.0093  c_loss=0.4149  ent=2.1568  t=2.7m
+update=   50  steps=  51200  ep_ret= -378.80  succ=0.05  a_loss=-0.0081  c_loss=0.5609  ent=2.1568  t=3.4m
+  saved results/models_v2/actor_50.pt
+update=   60  steps=  61440  ep_ret= -573.63  succ=0.00  a_loss=-0.0090  c_loss=0.0746  ent=2.1568  t=4.1m
+update=   70  steps=  71680  ep_ret= -223.59  succ=0.00  a_loss=-0.0106  c_loss=0.0496  ent=2.1568  t=4.8m
+update=   80  steps=  81920  ep_ret= -307.28  succ=0.00  a_loss=-0.0100  c_loss=0.4934  ent=2.1568  t=5.5m
+update=   90  steps=  92160  ep_ret= -169.86  succ=0.05  a_loss=-0.0072  c_loss=0.0708  ent=2.1568  t=6.1m
+update=  100  steps= 102400  ep_ret= -105.06  succ=0.05  a_loss=-0.0083  c_loss=0.0318  ent=2.1568  t=6.8m
+  saved results/models_v2/actor_100.pt
+update=  110  steps= 112640  ep_ret= -137.55  succ=0.05  a_loss=-0.0097  c_loss=0.4685  ent=2.1568  t=7.5m
+update=  120  steps= 122880  ep_ret= -248.88  succ=0.00  a_loss=-0.0077  c_loss=0.0613  ent=2.1568  t=8.2m
+update=  130  steps= 133120  ep_ret= -116.08  succ=0.05  a_loss=-0.0057  c_loss=0.3669  ent=2.1568  t=8.9m
+update=  140  steps= 143360  ep_ret=  -94.65  succ=0.05  a_loss=-0.0067  c_loss=0.0177  ent=2.1568  t=9.6m
+update=  150  steps= 153600  ep_ret=  -93.78  succ=0.00  a_loss=-0.0085  c_loss=0.1218  ent=2.1568  t=10.3m
+  saved results/models_v2/actor_150.pt
+update=  160  steps= 163840  ep_ret= -135.32  succ=0.10  a_loss=-0.0061  c_loss=0.0773  ent=2.1568  t=11.0m
+update=  170  steps= 174080  ep_ret= -145.36  succ=0.15  a_loss=-0.0083  c_loss=0.0405  ent=2.1568  t=11.6m
+update=  180  steps= 184320  ep_ret=  -53.40  succ=0.30  a_loss=-0.0063  c_loss=0.2832  ent=2.1568  t=12.3m
+update=  190  steps= 194560  ep_ret=  -85.89  succ=0.25  a_loss=-0.0052  c_loss=0.0935  ent=2.1568  t=13.0m
+update=  200  steps= 204800  ep_ret=  -93.34  succ=0.10  a_loss=-0.0073  c_loss=0.0754  ent=2.1568  t=13.7m
+  saved results/models_v2/actor_200.pt
+update=  210  steps= 215040  ep_ret=  -89.22  succ=0.15  a_loss=-0.0041  c_loss=0.1735  ent=2.1568  t=14.4m
+update=  220  steps= 225280  ep_ret= -127.57  succ=0.25  a_loss=-0.0101  c_loss=0.4007  ent=2.1568  t=15.1m
+update=  230  steps= 235520  ep_ret= -123.55  succ=0.40  a_loss=-0.0079  c_loss=0.0699  ent=2.1568  t=15.8m
+update=  240  steps= 245760  ep_ret= -115.39  succ=0.25  a_loss=-0.0088  c_loss=0.1247  ent=2.1568  t=16.4m
+update=  250  steps= 256000  ep_ret=    6.90  succ=0.30  a_loss=-0.0078  c_loss=0.1199  ent=2.1568  t=17.1m
+  saved results/models_v2/actor_250.pt
+update=  260  steps= 266240  ep_ret=   12.62  succ=0.15  a_loss=-0.0081  c_loss=0.0836  ent=2.1568  t=17.8m
+update=  270  steps= 276480  ep_ret=  -21.78  succ=0.30  a_loss=-0.0075  c_loss=0.2806  ent=2.1568  t=18.5m
+update=  280  steps= 286720  ep_ret=  -70.60  succ=0.30  a_loss=-0.0101  c_loss=0.1797  ent=2.1568  t=19.2m
+update=  290  steps= 296960  ep_ret=  -25.54  succ=0.25  a_loss=-0.0081  c_loss=0.2654  ent=2.1568  t=19.9m
+update=  300  steps= 307200  ep_ret=  -67.17  succ=0.15  a_loss=-0.0056  c_loss=0.1819  ent=2.1568  t=20.5m
+  saved results/models_v2/actor_300.pt
+update=  310  steps= 317440  ep_ret=  -89.43  succ=0.35  a_loss=-0.0106  c_loss=0.2184  ent=2.1568  t=21.2m
+update=  320  steps= 327680  ep_ret=  -48.68  succ=0.45  a_loss=-0.0050  c_loss=0.2511  ent=2.1568  t=21.9m
+update=  330  steps= 337920  ep_ret=  -24.72  succ=0.45  a_loss=-0.0110  c_loss=0.3666  ent=2.1568  t=22.6m
+update=  340  steps= 348160  ep_ret=   79.11  succ=0.50  a_loss=-0.0091  c_loss=0.1488  ent=2.1568  t=23.2m
+update=  350  steps= 358400  ep_ret=  -60.03  succ=0.30  a_loss=-0.0090  c_loss=0.1657  ent=2.1568  t=23.9m
+  saved results/models_v2/actor_350.pt
+update=  360  steps= 368640  ep_ret=   23.17  succ=0.35  a_loss=-0.0075  c_loss=0.0654  ent=2.1568  t=24.6m
+update=  370  steps= 378880  ep_ret=   34.74  succ=0.25  a_loss=-0.0040  c_loss=0.3343  ent=2.1568  t=25.2m
+update=  380  steps= 389120  ep_ret=  -33.25  succ=0.25  a_loss=-0.0090  c_loss=0.1838  ent=2.1568  t=25.9m
+update=  390  steps= 399360  ep_ret= -115.25  succ=0.25  a_loss=-0.0090  c_loss=0.0367  ent=2.1568  t=26.6m
+update=  400  steps= 409600  ep_ret= -239.51  succ=0.15  a_loss=-0.0122  c_loss=0.3380  ent=2.1568  t=27.3m
+  saved results/models_v2/actor_400.pt
+update=  410  steps= 419840  ep_ret= -220.52  succ=0.20  a_loss=-0.0098  c_loss=0.1379  ent=2.1568  t=27.9m
+update=  420  steps= 430080  ep_ret=  -25.46  succ=0.10  a_loss=-0.0107  c_loss=0.1891  ent=2.1568  t=28.6m
+update=  430  steps= 440320  ep_ret= -104.91  succ=0.10  a_loss=-0.0086  c_loss=0.1796  ent=2.1568  t=29.3m
+update=  440  steps= 450560  ep_ret=    0.76  succ=0.20  a_loss=-0.0096  c_loss=0.3239  ent=2.1568  t=30.0m
+update=  450  steps= 460800  ep_ret=   49.30  succ=0.40  a_loss=-0.0085  c_loss=0.1919  ent=2.1568  t=30.7m
+  saved results/models_v2/actor_450.pt
+update=  460  steps= 471040  ep_ret=    9.98  succ=0.40  a_loss=-0.0063  c_loss=0.1926  ent=2.1568  t=31.3m
+update=  470  steps= 481280  ep_ret=   18.34  succ=0.35  a_loss=-0.0096  c_loss=0.1688  ent=2.1568  t=32.0m
+update=  480  steps= 491520  ep_ret=  -10.16  succ=0.30  a_loss=-0.0062  c_loss=0.1792  ent=2.1568  t=32.7m
+update=  490  steps= 501760  ep_ret=   66.78  succ=0.45  a_loss=-0.0074  c_loss=0.1418  ent=2.1568  t=33.4m
+update=  500  steps= 512000  ep_ret=  113.11  succ=0.75  a_loss=-0.0050  c_loss=0.2225  ent=2.1568  t=34.0m
+  saved results/models_v2/actor_500.pt
+update=  510  steps= 522240  ep_ret=  100.49  succ=0.65  a_loss=-0.0069  c_loss=0.1339  ent=2.1568  t=34.7m
+update=  520  steps= 532480  ep_ret=   61.72  succ=0.80  a_loss=-0.0083  c_loss=0.2756  ent=2.1568  t=35.4m
+update=  530  steps= 542720  ep_ret=   89.99  succ=0.90  a_loss=-0.0095  c_loss=0.2646  ent=2.1568  t=36.1m
+update=  540  steps= 552960  ep_ret=  105.85  succ=0.80  a_loss=-0.0111  c_loss=0.2175  ent=2.1568  t=36.8m
+update=  550  steps= 563200  ep_ret=  130.54  succ=0.90  a_loss=-0.0109  c_loss=0.1724  ent=2.1568  t=37.5m
+  saved results/models_v2/actor_550.pt
+update=  560  steps= 573440  ep_ret=  111.29  succ=0.80  a_loss=-0.0087  c_loss=0.1095  ent=2.1568  t=38.2m
+update=  570  steps= 583680  ep_ret=  171.91  succ=0.75  a_loss=-0.0094  c_loss=0.0912  ent=2.1568  t=38.8m
+update=  580  steps= 593920  ep_ret= -137.38  succ=0.80  a_loss=-0.0090  c_loss=0.0850  ent=2.1568  t=39.5m
+update=  590  steps= 604160  ep_ret=   48.47  succ=0.85  a_loss=-0.0103  c_loss=0.0860  ent=2.1568  t=40.3m
+update=  600  steps= 614400  ep_ret=   79.61  succ=0.90  a_loss=-0.0091  c_loss=0.0920  ent=2.1568  t=40.9m
+  saved results/models_v2/actor_600.pt
+update=  610  steps= 624640  ep_ret=    5.65  succ=0.95  a_loss=-0.0129  c_loss=0.0801  ent=2.1568  t=41.6m
+update=  620  steps= 634880  ep_ret= -169.44  succ=0.75  a_loss=-0.0094  c_loss=0.0705  ent=2.1568  t=42.3m
+update=  630  steps= 645120  ep_ret=   66.91  succ=0.60  a_loss=-0.0096  c_loss=0.0606  ent=2.1568  t=43.0m
+update=  640  steps= 655360  ep_ret=  -22.22  succ=0.25  a_loss=-0.0122  c_loss=0.1157  ent=2.1568  t=43.7m
+update=  650  steps= 665600  ep_ret=   57.00  succ=0.60  a_loss=-0.0083  c_loss=0.1536  ent=2.1568  t=44.4m
+  saved results/models_v2/actor_650.pt
+update=  660  steps= 675840  ep_ret=  114.38  succ=0.80  a_loss=-0.0057  c_loss=0.1621  ent=2.1568  t=45.0m
+update=  670  steps= 686080  ep_ret=  122.40  succ=0.75  a_loss=-0.0096  c_loss=0.1213  ent=2.1568  t=45.8m
+update=  680  steps= 696320  ep_ret=  140.13  succ=0.70  a_loss=-0.0074  c_loss=0.1801  ent=2.1568  t=46.5m
+update=  690  steps= 706560  ep_ret=   78.26  succ=0.50  a_loss=-0.0106  c_loss=0.0797  ent=2.1568  t=47.2m
+update=  700  steps= 716800  ep_ret=   30.84  succ=0.60  a_loss=-0.0103  c_loss=0.0872  ent=2.1568  t=47.9m
+  saved results/models_v2/actor_700.pt
+update=  710  steps= 727040  ep_ret= -135.01  succ=0.55  a_loss=-0.0130  c_loss=0.0918  ent=2.1568  t=48.6m
+update=  720  steps= 737280  ep_ret=  -82.20  succ=0.55  a_loss=-0.0101  c_loss=0.1016  ent=2.1568  t=49.3m
+update=  730  steps= 747520  ep_ret=  -33.62  succ=0.50  a_loss=-0.0057  c_loss=0.0946  ent=2.1568  t=49.9m
+update=  740  steps= 757760  ep_ret= -258.48  succ=0.55  a_loss=-0.0093  c_loss=0.0744  ent=2.1568  t=50.6m
+update=  750  steps= 768000  ep_ret=  125.75  succ=0.65  a_loss=-0.0069  c_loss=0.0963  ent=2.1568  t=51.3m
+  saved results/models_v2/actor_750.pt
+update=  760  steps= 778240  ep_ret= -123.89  succ=0.40  a_loss=-0.0083  c_loss=0.0417  ent=2.1568  t=52.0m
+update=  770  steps= 788480  ep_ret=  -74.06  succ=0.35  a_loss=-0.0101  c_loss=0.0673  ent=2.1568  t=52.7m
+update=  780  steps= 798720  ep_ret=   59.38  succ=0.45  a_loss=-0.0075  c_loss=0.0652  ent=2.1568  t=53.4m
+update=  790  steps= 808960  ep_ret=   78.63  succ=0.45  a_loss=-0.0088  c_loss=0.0917  ent=2.1568  t=54.0m
+update=  800  steps= 819200  ep_ret=   96.77  succ=0.65  a_loss=-0.0102  c_loss=0.1631  ent=2.1568  t=54.7m
+  saved results/models_v2/actor_800.pt
+update=  810  steps= 829440  ep_ret=   25.43  succ=0.65  a_loss=-0.0095  c_loss=0.1282  ent=2.1568  t=55.4m
+update=  820  steps= 839680  ep_ret=  126.11  succ=0.80  a_loss=-0.0102  c_loss=0.0615  ent=2.1568  t=56.1m
+update=  830  steps= 849920  ep_ret=   79.73  succ=0.60  a_loss=-0.0112  c_loss=0.0675  ent=2.1568  t=56.8m
+update=  840  steps= 860160  ep_ret=  104.80  succ=0.65  a_loss=-0.0103  c_loss=0.0819  ent=2.1568  t=57.5m
+update=  850  steps= 870400  ep_ret=   84.67  succ=0.80  a_loss=-0.0057  c_loss=0.3694  ent=2.1568  t=58.1m
+  saved results/models_v2/actor_850.pt
+update=  860  steps= 880640  ep_ret=  157.28  succ=0.70  a_loss=-0.0065  c_loss=0.0660  ent=2.1568  t=58.8m
+update=  870  steps= 890880  ep_ret=  102.76  succ=0.80  a_loss=-0.0112  c_loss=0.0469  ent=2.1568  t=59.5m
+update=  880  steps= 901120  ep_ret=  163.94  succ=0.75  a_loss=-0.0070  c_loss=0.0584  ent=2.1568  t=60.2m
+update=  890  steps= 911360  ep_ret=   92.27  succ=0.65  a_loss=-0.0108  c_loss=0.1701  ent=2.1568  t=60.9m
+update=  900  steps= 921600  ep_ret=  -76.18  succ=0.60  a_loss=-0.0094  c_loss=0.2793  ent=2.1568  t=61.6m
+  saved results/models_v2/actor_900.pt
+update=  910  steps= 931840  ep_ret=  123.17  succ=0.75  a_loss=-0.0091  c_loss=0.1648  ent=2.1568  t=62.3m
+update=  920  steps= 942080  ep_ret=   81.39  succ=0.45  a_loss=-0.0118  c_loss=0.1079  ent=2.1568  t=63.0m
+update=  930  steps= 952320  ep_ret=   78.83  succ=0.60  a_loss=-0.0074  c_loss=0.0979  ent=2.1568  t=63.7m
+update=  940  steps= 962560  ep_ret=  -18.13  succ=0.30  a_loss=-0.0043  c_loss=0.2552  ent=2.1568  t=64.3m
+update=  950  steps= 972800  ep_ret=  -46.16  succ=0.15  a_loss=-0.0107  c_loss=0.1336  ent=2.1568  t=65.0m
+  saved results/models_v2/actor_950.pt
+update=  960  steps= 983040  ep_ret=  -43.55  succ=0.40  a_loss=-0.0110  c_loss=0.0773  ent=2.1568  t=65.7m
+update=  970  steps= 993280  ep_ret=   61.89  succ=0.45  a_loss=-0.0076  c_loss=0.0686  ent=2.1568  t=66.4m
+update=  980  steps=1003520  ep_ret=  111.86  succ=0.60  a_loss=-0.0087  c_loss=0.1046  ent=2.1568  t=67.1m
+update=  990  steps=1013760  ep_ret=  -29.13  succ=0.40  a_loss=-0.0115  c_loss=0.0940  ent=2.1568  t=67.8m
+update= 1000  steps=1024000  ep_ret=  121.60  succ=0.70  a_loss=-0.0120  c_loss=0.0847  ent=2.1568  t=68.5m
+  saved results/models_v2/actor_1000.pt
+update= 1010  steps=1034240  ep_ret=   90.44  succ=0.55  a_loss=-0.0089  c_loss=0.0684  ent=2.1568  t=69.2m
+update= 1020  steps=1044480  ep_ret=   55.88  succ=0.50  a_loss=-0.0100  c_loss=0.1323  ent=2.1568  t=69.8m
+update= 1030  steps=1054720  ep_ret=  188.07  succ=0.75  a_loss=-0.0096  c_loss=0.0352  ent=2.1568  t=70.5m
+update= 1040  steps=1064960  ep_ret=  181.47  succ=0.85  a_loss=-0.0113  c_loss=0.0624  ent=2.1568  t=71.2m
+update= 1050  steps=1075200  ep_ret=  233.29  succ=0.90  a_loss=-0.0108  c_loss=0.0382  ent=2.1568  t=71.9m
+  saved results/models_v2/actor_1050.pt
+update= 1060  steps=1085440  ep_ret= -216.10  succ=0.60  a_loss=-0.0129  c_loss=0.0436  ent=2.1568  t=72.6m
+update= 1070  steps=1095680  ep_ret=  107.79  succ=0.65  a_loss=-0.0166  c_loss=0.0633  ent=2.1568  t=73.3m
+update= 1080  steps=1105920  ep_ret=  -43.02  succ=0.60  a_loss=-0.0098  c_loss=0.0910  ent=2.1568  t=74.0m
+update= 1090  steps=1116160  ep_ret=  -16.62  succ=0.70  a_loss=-0.0106  c_loss=0.0444  ent=2.1568  t=74.7m
+update= 1100  steps=1126400  ep_ret=  153.78  succ=0.65  a_loss=-0.0085  c_loss=0.0380  ent=2.1568  t=75.4m
+  saved results/models_v2/actor_1100.pt
+update= 1110  steps=1136640  ep_ret=   86.33  succ=0.60  a_loss=-0.0074  c_loss=0.0383  ent=2.1568  t=76.1m
+update= 1120  steps=1146880  ep_ret=   68.88  succ=0.55  a_loss=-0.0096  c_loss=0.0321  ent=2.1568  t=76.8m
+update= 1130  steps=1157120  ep_ret=  -85.99  succ=0.55  a_loss=-0.0143  c_loss=0.0595  ent=2.1568  t=77.5m
+update= 1140  steps=1167360  ep_ret=  -50.16  succ=0.90  a_loss=-0.0073  c_loss=0.0544  ent=2.1568  t=78.2m
+update= 1150  steps=1177600  ep_ret=  149.15  succ=0.75  a_loss=-0.0091  c_loss=0.0560  ent=2.1568  t=78.8m
+  saved results/models_v2/actor_1150.pt
+update= 1160  steps=1187840  ep_ret=  106.93  succ=0.75  a_loss=-0.0128  c_loss=0.0448  ent=2.1568  t=79.5m
+update= 1170  steps=1198080  ep_ret=  215.93  succ=0.90  a_loss=-0.0076  c_loss=0.0216  ent=2.1568  t=80.2m
+update= 1180  steps=1208320  ep_ret=   97.22  succ=0.80  a_loss=-0.0072  c_loss=0.0365  ent=2.1568  t=80.9m
+update= 1190  steps=1218560  ep_ret=  142.44  succ=0.80  a_loss=-0.0095  c_loss=0.0305  ent=2.1568  t=81.6m
+update= 1200  steps=1228800  ep_ret=   79.33  succ=0.70  a_loss=-0.0070  c_loss=0.1023  ent=2.1568  t=82.3m
+  saved results/models_v2/actor_1200.pt
+update= 1210  steps=1239040  ep_ret=  154.84  succ=0.80  a_loss=-0.0056  c_loss=0.0289  ent=2.1568  t=83.0m
+update= 1220  steps=1249280  ep_ret=  222.82  succ=0.75  a_loss=-0.0088  c_loss=0.0736  ent=2.1568  t=83.7m
+update= 1230  steps=1259520  ep_ret=  147.88  succ=0.65  a_loss=-0.0099  c_loss=0.0579  ent=2.1568  t=84.4m
+update= 1240  steps=1269760  ep_ret=   42.90  succ=0.45  a_loss=-0.0106  c_loss=0.0365  ent=2.1568  t=85.1m
+update= 1250  steps=1280000  ep_ret=  -14.07  succ=0.30  a_loss=-0.0110  c_loss=0.0881  ent=2.1568  t=85.7m
+  saved results/models_v2/actor_1250.pt
+update= 1260  steps=1290240  ep_ret=   74.03  succ=0.45  a_loss=-0.0069  c_loss=0.0241  ent=2.1568  t=86.4m
+update= 1270  steps=1300480  ep_ret=   96.35  succ=0.45  a_loss=-0.0099  c_loss=0.1037  ent=2.1568  t=87.1m
+update= 1280  steps=1310720  ep_ret=  137.44  succ=0.65  a_loss=-0.0099  c_loss=0.0543  ent=2.1568  t=87.8m
+update= 1290  steps=1320960  ep_ret=  138.65  succ=0.70  a_loss=-0.0109  c_loss=0.0691  ent=2.1568  t=88.5m
+update= 1300  steps=1331200  ep_ret=  120.95  succ=0.65  a_loss=-0.0053  c_loss=0.1140  ent=2.1568  t=89.2m
+  saved results/models_v2/actor_1300.pt
+update= 1310  steps=1341440  ep_ret=   70.63  succ=0.35  a_loss=-0.0123  c_loss=0.0386  ent=2.1568  t=89.9m
+update= 1320  steps=1351680  ep_ret=  187.74  succ=0.70  a_loss=-0.0098  c_loss=0.0387  ent=2.1568  t=90.5m
+update= 1330  steps=1361920  ep_ret=  165.85  succ=0.65  a_loss=-0.0117  c_loss=0.0276  ent=2.1568  t=91.2m
+update= 1340  steps=1372160  ep_ret=  177.94  succ=0.85  a_loss=-0.0122  c_loss=0.0346  ent=2.1568  t=91.9m
+update= 1350  steps=1382400  ep_ret=  225.46  succ=0.80  a_loss=-0.0087  c_loss=0.0366  ent=2.1568  t=92.6m
+  saved results/models_v2/actor_1350.pt
+update= 1360  steps=1392640  ep_ret=  167.15  succ=0.80  a_loss=-0.0133  c_loss=0.0682  ent=2.1568  t=93.3m
+update= 1370  steps=1402880  ep_ret=  177.19  succ=0.65  a_loss=-0.0101  c_loss=0.0260  ent=2.1568  t=94.0m
+update= 1380  steps=1413120  ep_ret=  140.82  succ=0.60  a_loss=-0.0099  c_loss=0.0240  ent=2.1568  t=94.8m
+update= 1390  steps=1423360  ep_ret=  146.08  succ=0.65  a_loss=-0.0110  c_loss=0.0324  ent=2.1568  t=95.5m
+update= 1400  steps=1433600  ep_ret=  174.66  succ=0.75  a_loss=-0.0089  c_loss=0.0437  ent=2.1568  t=96.2m
+  saved results/models_v2/actor_1400.pt
+update= 1410  steps=1443840  ep_ret=  136.13  succ=0.65  a_loss=-0.0128  c_loss=0.0316  ent=2.1568  t=96.9m
+update= 1420  steps=1454080  ep_ret=   67.40  succ=0.70  a_loss=-0.0087  c_loss=0.0234  ent=2.1568  t=97.6m
+update= 1430  steps=1464320  ep_ret=  186.71  succ=0.75  a_loss=-0.0101  c_loss=0.0197  ent=2.1568  t=98.3m
+update= 1440  steps=1474560  ep_ret=   87.82  succ=0.50  a_loss=-0.0114  c_loss=0.0581  ent=2.1568  t=99.0m
+update= 1450  steps=1484800  ep_ret=  123.05  succ=0.75  a_loss=-0.0077  c_loss=0.0276  ent=2.1568  t=99.7m
+  saved results/models_v2/actor_1450.pt
+update= 1460  steps=1495040  ep_ret=   41.85  succ=0.80  a_loss=-0.0089  c_loss=0.0339  ent=2.1568  t=100.4m
+update= 1470  steps=1505280  ep_ret=  112.17  succ=0.65  a_loss=-0.0100  c_loss=0.0679  ent=2.1568  t=101.1m
+update= 1480  steps=1515520  ep_ret=   70.41  succ=0.70  a_loss=-0.0147  c_loss=0.0395  ent=2.1568  t=101.8m
+update= 1490  steps=1525760  ep_ret=  203.61  succ=0.80  a_loss=-0.0084  c_loss=0.0206  ent=2.1568  t=102.5m
+update= 1500  steps=1536000  ep_ret=  145.88  succ=0.70  a_loss=-0.0132  c_loss=0.0187  ent=2.1568  t=103.2m
+  saved results/models_v2/actor_1500.pt
+update= 1510  steps=1546240  ep_ret=    5.26  succ=0.60  a_loss=-0.0074  c_loss=0.0403  ent=2.1568  t=103.9m
+update= 1520  steps=1556480  ep_ret=  -16.06  succ=0.55  a_loss=-0.0109  c_loss=0.0476  ent=2.1568  t=104.6m
+update= 1530  steps=1566720  ep_ret=  -61.23  succ=0.60  a_loss=-0.0124  c_loss=0.0597  ent=2.1568  t=105.3m
+update= 1540  steps=1576960  ep_ret=  121.62  succ=0.80  a_loss=-0.0113  c_loss=0.0183  ent=2.1568  t=106.0m
+update= 1550  steps=1587200  ep_ret=  107.16  succ=0.55  a_loss=-0.0104  c_loss=0.2700  ent=2.1568  t=106.7m
+  saved results/models_v2/actor_1550.pt
+update= 1560  steps=1597440  ep_ret=  141.95  succ=0.65  a_loss=-0.0111  c_loss=0.0551  ent=2.1568  t=107.4m
+update= 1570  steps=1607680  ep_ret=  180.36  succ=0.70  a_loss=-0.0093  c_loss=0.0354  ent=2.1568  t=108.1m
+update= 1580  steps=1617920  ep_ret=  154.27  succ=0.70  a_loss=-0.0121  c_loss=0.0265  ent=2.1568  t=108.8m
+update= 1590  steps=1628160  ep_ret=  173.81  succ=0.85  a_loss=-0.0081  c_loss=0.0320  ent=2.1568  t=109.5m
+update= 1600  steps=1638400  ep_ret=  214.75  succ=0.85  a_loss=-0.0090  c_loss=0.0205  ent=2.1568  t=110.2m
+  saved results/models_v2/actor_1600.pt
+update= 1610  steps=1648640  ep_ret=  113.82  succ=0.60  a_loss=-0.0100  c_loss=0.0321  ent=2.1568  t=110.9m
+update= 1620  steps=1658880  ep_ret=  169.52  succ=0.70  a_loss=-0.0110  c_loss=0.0486  ent=2.1568  t=111.6m
+update= 1630  steps=1669120  ep_ret=  132.57  succ=0.70  a_loss=-0.0133  c_loss=0.0409  ent=2.1568  t=112.3m
+update= 1640  steps=1679360  ep_ret=  137.91  succ=0.70  a_loss=-0.0121  c_loss=0.0755  ent=2.1568  t=113.0m
+update= 1650  steps=1689600  ep_ret=  190.75  succ=0.75  a_loss=-0.0130  c_loss=0.0368  ent=2.1568  t=113.7m
+  saved results/models_v2/actor_1650.pt
+update= 1660  steps=1699840  ep_ret=  195.67  succ=0.80  a_loss=-0.0088  c_loss=0.0259  ent=2.1568  t=114.4m
+update= 1670  steps=1710080  ep_ret=  216.46  succ=0.80  a_loss=-0.0072  c_loss=0.0125  ent=2.1568  t=115.1m
+update= 1680  steps=1720320  ep_ret=  128.66  succ=0.75  a_loss=-0.0098  c_loss=0.0283  ent=2.1568  t=115.8m
+update= 1690  steps=1730560  ep_ret=  200.45  succ=0.70  a_loss=-0.0134  c_loss=0.0162  ent=2.1568  t=116.5m
+update= 1700  steps=1740800  ep_ret=   70.50  succ=0.90  a_loss=-0.0112  c_loss=0.0599  ent=2.1568  t=117.2m
+  saved results/models_v2/actor_1700.pt
+update= 1710  steps=1751040  ep_ret=  211.30  succ=0.80  a_loss=-0.0102  c_loss=0.0414  ent=2.1568  t=117.9m
+update= 1720  steps=1761280  ep_ret=  231.78  succ=0.85  a_loss=-0.0068  c_loss=0.1051  ent=2.1568  t=118.6m
+update= 1730  steps=1771520  ep_ret=  227.21  succ=0.85  a_loss=-0.0109  c_loss=0.0114  ent=2.1568  t=119.2m
+update= 1740  steps=1781760  ep_ret=  171.68  succ=0.80  a_loss=-0.0099  c_loss=0.0539  ent=2.1568  t=120.0m
+update= 1750  steps=1792000  ep_ret=   94.27  succ=0.75  a_loss=-0.0135  c_loss=0.1460  ent=2.1568  t=120.7m
+  saved results/models_v2/actor_1750.pt
+update= 1760  steps=1802240  ep_ret=  143.69  succ=0.70  a_loss=-0.0095  c_loss=0.0218  ent=2.1568  t=121.4m
+update= 1770  steps=1812480  ep_ret=   61.74  succ=0.45  a_loss=-0.0118  c_loss=0.0385  ent=2.1568  t=122.1m
+update= 1780  steps=1822720  ep_ret=  145.81  succ=0.65  a_loss=-0.0118  c_loss=0.0191  ent=2.1568  t=122.8m
+update= 1790  steps=1832960  ep_ret=  100.15  succ=0.75  a_loss=-0.0119  c_loss=0.1036  ent=2.1568  t=123.6m
+update= 1800  steps=1843200  ep_ret=  210.94  succ=0.80  a_loss=-0.0064  c_loss=0.0269  ent=2.1568  t=124.4m
+  saved results/models_v2/actor_1800.pt
+update= 1810  steps=1853440  ep_ret=  237.22  succ=0.90  a_loss=-0.0095  c_loss=0.0219  ent=2.1568  t=125.1m
+update= 1820  steps=1863680  ep_ret=  207.00  succ=0.70  a_loss=-0.0151  c_loss=0.0484  ent=2.1568  t=125.9m
+update= 1830  steps=1873920  ep_ret=   74.49  succ=0.60  a_loss=-0.0087  c_loss=0.1015  ent=2.1568  t=126.7m
+update= 1840  steps=1884160  ep_ret=  197.40  succ=0.85  a_loss=-0.0104  c_loss=0.0733  ent=2.1568  t=127.4m
+update= 1850  steps=1894400  ep_ret=  166.76  succ=0.80  a_loss=-0.0088  c_loss=0.0411  ent=2.1568  t=128.2m
+  saved results/models_v2/actor_1850.pt
+update= 1860  steps=1904640  ep_ret=   31.02  succ=0.65  a_loss=-0.0116  c_loss=0.0671  ent=2.1568  t=128.9m
+update= 1870  steps=1914880  ep_ret=   84.19  succ=0.60  a_loss=-0.0097  c_loss=0.0367  ent=2.1568  t=129.6m
+update= 1880  steps=1925120  ep_ret=  149.80  succ=0.65  a_loss=-0.0094  c_loss=0.0351  ent=2.1568  t=130.3m
+update= 1890  steps=1935360  ep_ret=  138.82  succ=0.85  a_loss=-0.0135  c_loss=0.0234  ent=2.1568  t=131.0m
+update= 1900  steps=1945600  ep_ret=  153.82  succ=0.70  a_loss=-0.0114  c_loss=0.0151  ent=2.1568  t=131.7m
+  saved results/models_v2/actor_1900.pt
+update= 1910  steps=1955840  ep_ret=  136.26  succ=0.60  a_loss=-0.0112  c_loss=0.0418  ent=2.1568  t=132.4m
+update= 1920  steps=1966080  ep_ret=  204.01  succ=0.80  a_loss=-0.0127  c_loss=0.0508  ent=2.1568  t=133.1m
+update= 1930  steps=1976320  ep_ret=   64.51  succ=0.55  a_loss=-0.0131  c_loss=0.0277  ent=2.1568  t=133.8m
+update= 1940  steps=1986560  ep_ret=   19.91  succ=0.40  a_loss=-0.0104  c_loss=0.0689  ent=2.1568  t=134.5m
+update= 1950  steps=1996800  ep_ret=  159.16  succ=0.65  a_loss=-0.0076  c_loss=0.0260  ent=2.1568  t=135.2m
+  saved results/models_v2/actor_1950.pt
+update= 1960  steps=2007040  ep_ret=  -12.41  succ=0.65  a_loss=-0.0068  c_loss=0.0197  ent=2.1568  t=135.9m
+update= 1970  steps=2017280  ep_ret=  168.71  succ=0.70  a_loss=-0.0082  c_loss=0.0619  ent=2.1568  t=136.6m
+update= 1980  steps=2027520  ep_ret=  158.53  succ=0.70  a_loss=-0.0110  c_loss=0.0320  ent=2.1568  t=137.3m
+update= 1990  steps=2037760  ep_ret=  198.61  succ=0.85  a_loss=-0.0100  c_loss=0.0285  ent=2.1568  t=138.0m
+update= 2000  steps=2048000  ep_ret=   73.49  succ=0.70  a_loss=-0.0098  c_loss=0.1576  ent=2.1568  t=138.7m
+  saved results/models_v2/actor_2000.pt
+update= 2010  steps=2058240  ep_ret=   97.76  succ=0.55  a_loss=-0.0092  c_loss=0.0264  ent=2.1568  t=139.4m
+update= 2020  steps=2068480  ep_ret=  108.49  succ=0.65  a_loss=-0.0114  c_loss=0.0195  ent=2.1568  t=140.1m
+update= 2030  steps=2078720  ep_ret=  139.45  succ=0.65  a_loss=-0.0145  c_loss=0.0461  ent=2.1568  t=140.8m
+update= 2040  steps=2088960  ep_ret=  248.36  succ=0.90  a_loss=-0.0076  c_loss=0.0138  ent=2.1568  t=141.5m
+update= 2050  steps=2099200  ep_ret=  138.85  succ=0.95  a_loss=-0.0114  c_loss=0.0194  ent=2.1568  t=142.2m
+  saved results/models_v2/actor_2050.pt
+update= 2060  steps=2109440  ep_ret=   64.50  succ=0.75  a_loss=-0.0118  c_loss=0.0162  ent=2.1568  t=142.9m
+update= 2070  steps=2119680  ep_ret=   62.75  succ=0.65  a_loss=-0.0116  c_loss=0.0387  ent=2.1568  t=143.5m
+update= 2080  steps=2129920  ep_ret=  153.72  succ=0.75  a_loss=-0.0066  c_loss=0.0192  ent=2.1568  t=144.2m
+update= 2090  steps=2140160  ep_ret=  106.45  succ=0.60  a_loss=-0.0123  c_loss=0.0675  ent=2.1568  t=145.0m
+update= 2100  steps=2150400  ep_ret=   98.72  succ=0.65  a_loss=-0.0092  c_loss=0.0470  ent=2.1568  t=145.7m
+  saved results/models_v2/actor_2100.pt
+update= 2110  steps=2160640  ep_ret=  143.11  succ=0.65  a_loss=-0.0132  c_loss=0.0272  ent=2.1568  t=146.4m
+update= 2120  steps=2170880  ep_ret=  133.73  succ=0.60  a_loss=-0.0099  c_loss=0.0270  ent=2.1568  t=147.1m
+update= 2130  steps=2181120  ep_ret=  108.69  succ=0.60  a_loss=-0.0120  c_loss=0.0734  ent=2.1568  t=147.8m
+update= 2140  steps=2191360  ep_ret=  120.07  succ=0.65  a_loss=-0.0142  c_loss=0.0555  ent=2.1568  t=148.4m
+update= 2150  steps=2201600  ep_ret=   86.88  succ=0.55  a_loss=-0.0156  c_loss=0.0510  ent=2.1568  t=149.1m
+  saved results/models_v2/actor_2150.pt
+update= 2160  steps=2211840  ep_ret=  179.14  succ=0.75  a_loss=-0.0084  c_loss=0.0104  ent=2.1568  t=149.8m
+update= 2170  steps=2222080  ep_ret=   63.62  succ=0.55  a_loss=-0.0103  c_loss=0.0215  ent=2.1568  t=150.5m
+update= 2180  steps=2232320  ep_ret=  175.45  succ=0.70  a_loss=-0.0098  c_loss=0.0249  ent=2.1568  t=151.2m
+update= 2190  steps=2242560  ep_ret=  183.97  succ=0.65  a_loss=-0.0055  c_loss=0.0175  ent=2.1568  t=151.9m
+update= 2200  steps=2252800  ep_ret=  147.03  succ=0.60  a_loss=-0.0127  c_loss=0.0217  ent=2.1568  t=152.6m
+  saved results/models_v2/actor_2200.pt
+update= 2210  steps=2263040  ep_ret=  149.02  succ=0.75  a_loss=-0.0142  c_loss=0.0201  ent=2.1568  t=153.3m
+update= 2220  steps=2273280  ep_ret=  127.17  succ=0.55  a_loss=-0.0093  c_loss=0.0435  ent=2.1568  t=154.0m
+update= 2230  steps=2283520  ep_ret=  159.76  succ=0.65  a_loss=-0.0125  c_loss=0.0196  ent=2.1568  t=154.7m
+update= 2240  steps=2293760  ep_ret=   98.80  succ=0.55  a_loss=-0.0087  c_loss=0.0451  ent=2.1568  t=155.4m
+update= 2250  steps=2304000  ep_ret=   48.89  succ=0.25  a_loss=-0.0095  c_loss=0.0408  ent=2.1568  t=156.2m
+  saved results/models_v2/actor_2250.pt
+update= 2260  steps=2314240  ep_ret=   65.24  succ=0.50  a_loss=-0.0128  c_loss=0.0277  ent=2.1568  t=156.9m
+update= 2270  steps=2324480  ep_ret=  155.51  succ=0.55  a_loss=-0.0116  c_loss=0.1314  ent=2.1568  t=157.6m
+update= 2280  steps=2334720  ep_ret=   93.87  succ=0.55  a_loss=-0.0123  c_loss=0.0411  ent=2.1568  t=158.3m
+update= 2290  steps=2344960  ep_ret=  119.16  succ=0.45  a_loss=-0.0115  c_loss=0.0245  ent=2.1568  t=159.0m
+update= 2300  steps=2355200  ep_ret=  128.54  succ=0.60  a_loss=-0.0083  c_loss=0.0191  ent=2.1568  t=159.6m
+  saved results/models_v2/actor_2300.pt
+update= 2310  steps=2365440  ep_ret=  116.60  succ=0.65  a_loss=-0.0124  c_loss=0.0219  ent=2.1568  t=160.3m
+update= 2320  steps=2375680  ep_ret=  132.62  succ=0.65  a_loss=-0.0114  c_loss=0.0173  ent=2.1568  t=161.1m
+update= 2330  steps=2385920  ep_ret=   33.28  succ=0.45  a_loss=-0.0112  c_loss=0.0336  ent=2.1568  t=161.8m
+update= 2340  steps=2396160  ep_ret=  145.57  succ=0.65  a_loss=-0.0081  c_loss=0.0211  ent=2.1568  t=162.4m
+update= 2350  steps=2406400  ep_ret=  127.80  succ=0.75  a_loss=-0.0066  c_loss=0.0169  ent=2.1568  t=163.1m
+  saved results/models_v2/actor_2350.pt
+update= 2360  steps=2416640  ep_ret=  133.15  succ=0.55  a_loss=-0.0115  c_loss=0.0335  ent=2.1568  t=163.8m
+update= 2370  steps=2426880  ep_ret=  172.41  succ=0.65  a_loss=-0.0086  c_loss=0.0244  ent=2.1568  t=164.6m
+update= 2380  steps=2437120  ep_ret=   97.34  succ=0.50  a_loss=-0.0118  c_loss=0.0187  ent=2.1568  t=165.3m
+update= 2390  steps=2447360  ep_ret=  -52.15  succ=0.45  a_loss=-0.0116  c_loss=0.0728  ent=2.1568  t=166.0m
+update= 2400  steps=2457600  ep_ret=   28.86  succ=0.55  a_loss=-0.0123  c_loss=0.0286  ent=2.1568  t=166.7m
+  saved results/models_v2/actor_2400.pt
+update= 2410  steps=2467840  ep_ret=  137.97  succ=0.70  a_loss=-0.0091  c_loss=0.0160  ent=2.1568  t=167.4m
+update= 2420  steps=2478080  ep_ret=   88.61  succ=0.65  a_loss=-0.0152  c_loss=0.0374  ent=2.1568  t=168.1m
+update= 2430  steps=2488320  ep_ret=   87.24  succ=0.60  a_loss=-0.0106  c_loss=0.0382  ent=2.1568  t=168.8m
+update= 2440  steps=2498560  ep_ret=   28.14  succ=0.55  a_loss=-0.0089  c_loss=0.0571  ent=2.1568  t=169.5m
+update= 2450  steps=2508800  ep_ret=   23.13  succ=0.50  a_loss=-0.0122  c_loss=0.0211  ent=2.1568  t=170.2m
+  saved results/models_v2/actor_2450.pt
+update= 2460  steps=2519040  ep_ret=   53.58  succ=0.40  a_loss=-0.0087  c_loss=0.0300  ent=2.1568  t=170.8m
+update= 2470  steps=2529280  ep_ret=  135.84  succ=0.60  a_loss=-0.0109  c_loss=0.0170  ent=2.1568  t=171.5m
+update= 2480  steps=2539520  ep_ret=  166.40  succ=0.75  a_loss=-0.0118  c_loss=0.0137  ent=2.1568  t=172.3m
+update= 2490  steps=2549760  ep_ret=  203.83  succ=0.80  a_loss=-0.0089  c_loss=0.0151  ent=2.1568  t=173.0m
+update= 2500  steps=2560000  ep_ret=  107.29  succ=0.65  a_loss=-0.0163  c_loss=0.0299  ent=2.1568  t=173.7m
+  saved results/models_v2/actor_2500.pt
+update= 2510  steps=2570240  ep_ret=  144.47  succ=0.60  a_loss=-0.0095  c_loss=0.0283  ent=2.1568  t=174.4m
+update= 2520  steps=2580480  ep_ret=  181.77  succ=0.75  a_loss=-0.0088  c_loss=0.0215  ent=2.1568  t=175.1m
+update= 2530  steps=2590720  ep_ret=  100.28  succ=0.60  a_loss=-0.0149  c_loss=0.0162  ent=2.1568  t=175.9m
+update= 2540  steps=2600960  ep_ret=  206.72  succ=0.80  a_loss=-0.0092  c_loss=0.0361  ent=2.1568  t=176.6m
+update= 2550  steps=2611200  ep_ret=   26.08  succ=0.65  a_loss=-0.0081  c_loss=0.2417  ent=2.1568  t=177.4m
+  saved results/models_v2/actor_2550.pt
+update= 2560  steps=2621440  ep_ret=  119.70  succ=0.70  a_loss=-0.0116  c_loss=0.0201  ent=2.1568  t=178.1m
+update= 2570  steps=2631680  ep_ret=  122.45  succ=0.75  a_loss=-0.0098  c_loss=0.0450  ent=2.1568  t=178.9m
+update= 2580  steps=2641920  ep_ret=  142.23  succ=0.85  a_loss=-0.0114  c_loss=0.0134  ent=2.1568  t=179.6m
+update= 2590  steps=2652160  ep_ret=   86.55  succ=0.60  a_loss=-0.0117  c_loss=0.0817  ent=2.1568  t=180.3m
+update= 2600  steps=2662400  ep_ret=  123.45  succ=0.80  a_loss=-0.0080  c_loss=0.0262  ent=2.1568  t=181.1m
+  saved results/models_v2/actor_2600.pt
+update= 2610  steps=2672640  ep_ret=  171.38  succ=0.75  a_loss=-0.0127  c_loss=0.0166  ent=2.1568  t=181.8m
+update= 2620  steps=2682880  ep_ret=  130.36  succ=0.80  a_loss=-0.0088  c_loss=0.0169  ent=2.1568  t=182.6m
+update= 2630  steps=2693120  ep_ret=  212.88  succ=0.90  a_loss=-0.0115  c_loss=0.0191  ent=2.1568  t=183.3m
+update= 2640  steps=2703360  ep_ret=  175.68  succ=0.70  a_loss=-0.0093  c_loss=0.0274  ent=2.1568  t=184.1m
+update= 2650  steps=2713600  ep_ret=   87.93  succ=0.75  a_loss=-0.0087  c_loss=0.0474  ent=2.1568  t=184.8m
+  saved results/models_v2/actor_2650.pt
+update= 2660  steps=2723840  ep_ret=  186.79  succ=0.75  a_loss=-0.0120  c_loss=0.0140  ent=2.1568  t=185.6m
+update= 2670  steps=2734080  ep_ret=  198.39  succ=0.80  a_loss=-0.0065  c_loss=0.0051  ent=2.1568  t=186.3m
+update= 2680  steps=2744320  ep_ret=   89.88  succ=0.75  a_loss=-0.0139  c_loss=0.1373  ent=2.1568  t=187.1m
+update= 2690  steps=2754560  ep_ret=   72.08  succ=0.75  a_loss=-0.0138  c_loss=0.0169  ent=2.1568  t=187.8m
+update= 2700  steps=2764800  ep_ret=   66.65  succ=0.65  a_loss=-0.0094  c_loss=0.0253  ent=2.1568  t=188.5m
+  saved results/models_v2/actor_2700.pt
+update= 2710  steps=2775040  ep_ret=   84.06  succ=0.80  a_loss=-0.0110  c_loss=0.0262  ent=2.1568  t=189.3m
+update= 2720  steps=2785280  ep_ret=  172.91  succ=0.65  a_loss=-0.0109  c_loss=0.0248  ent=2.1568  t=190.0m
+update= 2730  steps=2795520  ep_ret=   53.80  succ=0.80  a_loss=-0.0082  c_loss=0.0602  ent=2.1568  t=190.8m
+update= 2740  steps=2805760  ep_ret=  177.37  succ=0.90  a_loss=-0.0098  c_loss=0.0210  ent=2.1568  t=191.5m
+update= 2750  steps=2816000  ep_ret=  164.65  succ=0.70  a_loss=-0.0128  c_loss=0.0720  ent=2.1568  t=192.3m
+  saved results/models_v2/actor_2750.pt
+update= 2760  steps=2826240  ep_ret=   62.30  succ=0.60  a_loss=-0.0066  c_loss=0.0391  ent=2.1568  t=193.0m
+update= 2770  steps=2836480  ep_ret=   78.04  succ=0.85  a_loss=-0.0131  c_loss=0.0292  ent=2.1568  t=193.7m
+update= 2780  steps=2846720  ep_ret=  118.46  succ=0.80  a_loss=-0.0124  c_loss=0.0247  ent=2.1568  t=194.5m
+update= 2790  steps=2856960  ep_ret=  119.40  succ=0.70  a_loss=-0.0069  c_loss=0.0370  ent=2.1568  t=195.2m
+update= 2800  steps=2867200  ep_ret=   75.42  succ=0.70  a_loss=-0.0082  c_loss=0.1156  ent=2.1568  t=195.9m
+  saved results/models_v2/actor_2800.pt
+update= 2810  steps=2877440  ep_ret=  141.07  succ=0.70  a_loss=-0.0140  c_loss=0.0517  ent=2.1568  t=196.7m
+update= 2820  steps=2887680  ep_ret=  158.70  succ=0.80  a_loss=-0.0127  c_loss=0.0132  ent=2.1568  t=197.4m
+update= 2830  steps=2897920  ep_ret=  149.30  succ=0.65  a_loss=-0.0082  c_loss=0.0142  ent=2.1568  t=198.2m
+update= 2840  steps=2908160  ep_ret=  118.97  succ=0.85  a_loss=-0.0116  c_loss=0.0142  ent=2.1568  t=198.9m
+update= 2850  steps=2918400  ep_ret=  139.99  succ=0.75  a_loss=-0.0072  c_loss=0.0105  ent=2.1568  t=199.7m
+  saved results/models_v2/actor_2850.pt
+update= 2860  steps=2928640  ep_ret=   49.50  succ=0.85  a_loss=-0.0078  c_loss=0.0386  ent=2.1568  t=200.5m
+update= 2870  steps=2938880  ep_ret=   47.53  succ=0.75  a_loss=-0.0101  c_loss=0.0393  ent=2.1568  t=201.3m
+update= 2880  steps=2949120  ep_ret=  164.45  succ=0.80  a_loss=-0.0111  c_loss=0.0298  ent=2.1568  t=202.0m
+update= 2890  steps=2959360  ep_ret=  153.19  succ=0.80  a_loss=-0.0086  c_loss=0.0511  ent=2.1568  t=202.7m
+update= 2900  steps=2969600  ep_ret=   91.86  succ=0.90  a_loss=-0.0083  c_loss=0.0225  ent=2.1568  t=203.5m
+  saved results/models_v2/actor_2900.pt
+update= 2910  steps=2979840  ep_ret=  148.46  succ=0.85  a_loss=-0.0111  c_loss=0.0236  ent=2.1568  t=204.3m
+update= 2920  steps=2990080  ep_ret=  115.38  succ=0.80  a_loss=-0.0110  c_loss=0.0239  ent=2.1568  t=205.0m
+update= 2930  steps=3000320  ep_ret=  159.04  succ=0.85  a_loss=-0.0110  c_loss=0.0312  ent=2.1568  t=205.8m
+update= 2940  steps=3010560  ep_ret=   65.26  succ=0.85  a_loss=-0.0089  c_loss=0.0111  ent=2.1568  t=206.5m
+update= 2950  steps=3020800  ep_ret=  163.13  succ=0.90  a_loss=-0.0116  c_loss=0.0510  ent=2.1568  t=207.3m
+  saved results/models_v2/actor_2950.pt
+update= 2960  steps=3031040  ep_ret=  -92.71  succ=0.80  a_loss=-0.0101  c_loss=0.0408  ent=2.1568  t=208.0m
+update= 2970  steps=3041280  ep_ret=   74.74  succ=0.90  a_loss=-0.0097  c_loss=0.0215  ent=2.1568  t=208.8m
+update= 2980  steps=3051520  ep_ret=  131.11  succ=0.85  a_loss=-0.0127  c_loss=0.0202  ent=2.1568  t=209.5m
+update= 2990  steps=3061760  ep_ret=  204.82  succ=0.95  a_loss=-0.0140  c_loss=0.0158  ent=2.1568  t=210.3m
+update= 3000  steps=3072000  ep_ret=   67.92  succ=0.90  a_loss=-0.0112  c_loss=0.0487  ent=2.1568  t=211.0m
+  saved results/models_v2/actor_3000.pt
+update= 3010  steps=3082240  ep_ret=    8.55  succ=0.80  a_loss=-0.0105  c_loss=0.0337  ent=2.1568  t=211.7m
+update= 3020  steps=3092480  ep_ret= -215.24  succ=0.85  a_loss=-0.0097  c_loss=0.0226  ent=2.1568  t=212.5m
+update= 3030  steps=3102720  ep_ret=  148.35  succ=0.75  a_loss=-0.0092  c_loss=0.0315  ent=2.1568  t=213.2m
+update= 3040  steps=3112960  ep_ret=  121.33  succ=0.90  a_loss=-0.0106  c_loss=0.0283  ent=2.1568  t=213.9m
+update= 3050  steps=3123200  ep_ret=   17.78  succ=0.85  a_loss=-0.0067  c_loss=0.0504  ent=2.1568  t=214.7m
+  saved results/models_v2/actor_3050.pt
+update= 3060  steps=3133440  ep_ret=  185.19  succ=1.00  a_loss=-0.0092  c_loss=0.0248  ent=2.1568  t=215.5m
+update= 3070  steps=3143680  ep_ret=  217.57  succ=0.95  a_loss=-0.0108  c_loss=0.0106  ent=2.1568  t=216.2m
+update= 3080  steps=3153920  ep_ret=  156.83  succ=0.90  a_loss=-0.0111  c_loss=0.0201  ent=2.1568  t=217.0m
+update= 3090  steps=3164160  ep_ret=  202.73  succ=0.95  a_loss=-0.0099  c_loss=0.0174  ent=2.1568  t=217.7m
+update= 3100  steps=3174400  ep_ret=  176.35  succ=0.85  a_loss=-0.0103  c_loss=0.0317  ent=2.1568  t=218.4m
+  saved results/models_v2/actor_3100.pt
+update= 3110  steps=3184640  ep_ret=  156.70  succ=0.85  a_loss=-0.0093  c_loss=0.0146  ent=2.1568  t=219.2m
+update= 3120  steps=3194880  ep_ret=  164.09  succ=0.80  a_loss=-0.0092  c_loss=0.0343  ent=2.1568  t=219.9m
+update= 3130  steps=3205120  ep_ret=  -23.51  succ=0.55  a_loss=-0.0088  c_loss=0.0150  ent=2.1568  t=220.6m
+update= 3140  steps=3215360  ep_ret=   37.63  succ=0.60  a_loss=-0.0116  c_loss=0.1260  ent=2.1568  t=221.4m
+update= 3150  steps=3225600  ep_ret=   -7.64  succ=0.80  a_loss=-0.0095  c_loss=0.1156  ent=2.1568  t=222.1m
+  saved results/models_v2/actor_3150.pt
+update= 3160  steps=3235840  ep_ret=  132.53  succ=0.70  a_loss=-0.0087  c_loss=0.0412  ent=2.1568  t=222.9m
+update= 3170  steps=3246080  ep_ret=   89.55  succ=0.65  a_loss=-0.0108  c_loss=0.0240  ent=2.1568  t=223.6m
+update= 3180  steps=3256320  ep_ret=  129.94  succ=0.65  a_loss=-0.0095  c_loss=0.0223  ent=2.1568  t=224.3m
+update= 3190  steps=3266560  ep_ret=  171.06  succ=0.85  a_loss=-0.0124  c_loss=0.0151  ent=2.1568  t=225.1m
+update= 3200  steps=3276800  ep_ret=  182.64  succ=0.75  a_loss=-0.0059  c_loss=0.0243  ent=2.1568  t=225.8m
+  saved results/models_v2/actor_3200.pt
+update= 3210  steps=3287040  ep_ret=  140.63  succ=1.00  a_loss=-0.0103  c_loss=0.0120  ent=2.1568  t=226.6m
+update= 3220  steps=3297280  ep_ret=  206.25  succ=0.85  a_loss=-0.0115  c_loss=0.0225  ent=2.1568  t=227.3m
+update= 3230  steps=3307520  ep_ret=   20.61  succ=0.85  a_loss=-0.0059  c_loss=0.0759  ent=2.1568  t=228.0m
+update= 3240  steps=3317760  ep_ret=   95.19  succ=0.85  a_loss=-0.0063  c_loss=0.0694  ent=2.1568  t=228.8m
+update= 3250  steps=3328000  ep_ret=   66.87  succ=0.90  a_loss=-0.0095  c_loss=0.0153  ent=2.1568  t=229.5m
+  saved results/models_v2/actor_3250.pt
+update= 3260  steps=3338240  ep_ret=  192.86  succ=0.90  a_loss=-0.0106  c_loss=0.0331  ent=2.1568  t=230.3m
+update= 3270  steps=3348480  ep_ret=  221.31  succ=0.90  a_loss=-0.0104  c_loss=0.0136  ent=2.1568  t=231.0m
+update= 3280  steps=3358720  ep_ret=  159.34  succ=0.85  a_loss=-0.0085  c_loss=0.0355  ent=2.1568  t=231.8m
+update= 3290  steps=3368960  ep_ret=   73.04  succ=0.95  a_loss=-0.0076  c_loss=0.0135  ent=2.1568  t=232.5m
+update= 3300  steps=3379200  ep_ret=  150.73  succ=0.80  a_loss=-0.0117  c_loss=0.0101  ent=2.1568  t=233.2m
+  saved results/models_v2/actor_3300.pt
+update= 3310  steps=3389440  ep_ret=   -0.45  succ=0.85  a_loss=-0.0114  c_loss=0.0131  ent=2.1568  t=234.0m
+update= 3320  steps=3399680  ep_ret=  161.68  succ=0.95  a_loss=-0.0124  c_loss=0.0167  ent=2.1568  t=234.7m
+update= 3330  steps=3409920  ep_ret=  206.38  succ=0.85  a_loss=-0.0111  c_loss=0.0163  ent=2.1568  t=235.4m
+update= 3340  steps=3420160  ep_ret=  182.76  succ=1.00  a_loss=-0.0104  c_loss=0.0094  ent=2.1568  t=236.1m
+update= 3350  steps=3430400  ep_ret=  133.31  succ=0.95  a_loss=-0.0119  c_loss=0.0751  ent=2.1568  t=236.9m
+  saved results/models_v2/actor_3350.pt
+update= 3360  steps=3440640  ep_ret=  115.76  succ=0.80  a_loss=-0.0119  c_loss=0.0234  ent=2.1568  t=237.6m
+update= 3370  steps=3450880  ep_ret=  143.60  succ=0.80  a_loss=-0.0058  c_loss=0.0346  ent=2.1568  t=238.3m
+update= 3380  steps=3461120  ep_ret=    5.65  succ=0.95  a_loss=-0.0114  c_loss=0.0116  ent=2.1568  t=239.1m
+update= 3390  steps=3471360  ep_ret=  190.74  succ=1.00  a_loss=-0.0092  c_loss=0.0119  ent=2.1568  t=239.8m
+update= 3400  steps=3481600  ep_ret=  189.54  succ=0.90  a_loss=-0.0075  c_loss=0.0107  ent=2.1568  t=240.5m
+  saved results/models_v2/actor_3400.pt
+update= 3410  steps=3491840  ep_ret=  172.68  succ=0.90  a_loss=-0.0072  c_loss=0.0146  ent=2.1568  t=241.3m
+update= 3420  steps=3502080  ep_ret=  242.81  succ=1.00  a_loss=-0.0084  c_loss=0.0314  ent=2.1568  t=242.1m
+update= 3430  steps=3512320  ep_ret=   76.41  succ=0.90  a_loss=-0.0089  c_loss=0.0300  ent=2.1568  t=242.8m
+update= 3440  steps=3522560  ep_ret=   80.02  succ=0.80  a_loss=-0.0034  c_loss=0.0258  ent=2.1568  t=243.6m
+update= 3450  steps=3532800  ep_ret=  166.18  succ=0.90  a_loss=-0.0094  c_loss=0.0257  ent=2.1568  t=244.3m
+  saved results/models_v2/actor_3450.pt
+update= 3460  steps=3543040  ep_ret=  -36.80  succ=0.85  a_loss=-0.0108  c_loss=0.2653  ent=2.1568  t=245.1m
+update= 3470  steps=3553280  ep_ret=  -69.93  succ=0.90  a_loss=-0.0103  c_loss=0.0208  ent=2.1568  t=245.9m
+update= 3480  steps=3563520  ep_ret=  120.67  succ=0.95  a_loss=-0.0113  c_loss=0.0144  ent=2.1568  t=246.6m
+update= 3490  steps=3573760  ep_ret=  154.40  succ=0.90  a_loss=-0.0118  c_loss=0.0292  ent=2.1568  t=247.4m
+update= 3500  steps=3584000  ep_ret=   54.35  succ=0.75  a_loss=-0.0136  c_loss=0.0314  ent=2.1568  t=248.2m
+  saved results/models_v2/actor_3500.pt
+update= 3510  steps=3594240  ep_ret=  196.28  succ=0.80  a_loss=-0.0115  c_loss=0.0151  ent=2.1568  t=249.0m
+update= 3520  steps=3604480  ep_ret=  111.02  succ=0.85  a_loss=-0.0091  c_loss=0.0520  ent=2.1568  t=249.7m
+update= 3530  steps=3614720  ep_ret=  104.22  succ=0.75  a_loss=-0.0090  c_loss=0.0160  ent=2.1568  t=250.5m
+update= 3540  steps=3624960  ep_ret=  116.31  succ=0.95  a_loss=-0.0087  c_loss=0.0477  ent=2.1568  t=251.2m
+update= 3550  steps=3635200  ep_ret=  118.21  succ=0.80  a_loss=-0.0108  c_loss=0.0185  ent=2.1568  t=251.9m
+  saved results/models_v2/actor_3550.pt
+update= 3560  steps=3645440  ep_ret=  154.23  succ=0.90  a_loss=-0.0110  c_loss=0.0205  ent=2.1568  t=252.7m
+update= 3570  steps=3655680  ep_ret=  167.64  succ=0.85  a_loss=-0.0090  c_loss=0.0154  ent=2.1568  t=253.4m
+update= 3580  steps=3665920  ep_ret=  231.72  succ=0.95  a_loss=-0.0108  c_loss=0.0128  ent=2.1568  t=254.1m
+update= 3590  steps=3676160  ep_ret=  126.57  succ=0.80  a_loss=-0.0088  c_loss=0.0116  ent=2.1568  t=254.9m
+update= 3600  steps=3686400  ep_ret=  111.11  succ=0.80  a_loss=-0.0102  c_loss=0.0159  ent=2.1568  t=255.6m
+  saved results/models_v2/actor_3600.pt
+update= 3610  steps=3696640  ep_ret=  147.79  succ=0.80  a_loss=-0.0110  c_loss=0.0510  ent=2.1568  t=256.4m
+update= 3620  steps=3706880  ep_ret=  227.26  succ=0.85  a_loss=-0.0118  c_loss=0.0289  ent=2.1568  t=257.1m
+update= 3630  steps=3717120  ep_ret=   78.28  succ=0.80  a_loss=-0.0096  c_loss=0.1567  ent=2.1568  t=257.8m
+update= 3640  steps=3727360  ep_ret=  -14.36  succ=0.80  a_loss=-0.0106  c_loss=0.0220  ent=2.1568  t=258.6m
+update= 3650  steps=3737600  ep_ret=   36.08  succ=0.90  a_loss=-0.0124  c_loss=0.0384  ent=2.1568  t=259.3m
+  saved results/models_v2/actor_3650.pt
+update= 3660  steps=3747840  ep_ret=  216.77  succ=0.85  a_loss=-0.0102  c_loss=0.0240  ent=2.1568  t=260.1m
+update= 3670  steps=3758080  ep_ret=  162.40  succ=0.75  a_loss=-0.0113  c_loss=0.0067  ent=2.1568  t=260.8m
+update= 3680  steps=3768320  ep_ret=   61.91  succ=0.80  a_loss=-0.0062  c_loss=0.0135  ent=2.1568  t=261.5m
+update= 3690  steps=3778560  ep_ret=  136.61  succ=0.80  a_loss=-0.0069  c_loss=0.0136  ent=2.1568  t=262.3m
+update= 3700  steps=3788800  ep_ret=  160.41  succ=0.85  a_loss=-0.0072  c_loss=0.0137  ent=2.1568  t=263.0m
+  saved results/models_v2/actor_3700.pt
+update= 3710  steps=3799040  ep_ret=  151.62  succ=0.85  a_loss=-0.0118  c_loss=0.0225  ent=2.1568  t=263.7m
+update= 3720  steps=3809280  ep_ret=  228.30  succ=0.85  a_loss=-0.0089  c_loss=0.0277  ent=2.1568  t=264.5m
+update= 3730  steps=3819520  ep_ret=    7.70  succ=0.80  a_loss=-0.0070  c_loss=0.0165  ent=2.1568  t=265.2m
+update= 3740  steps=3829760  ep_ret=  142.79  succ=0.70  a_loss=-0.0106  c_loss=0.0120  ent=2.1568  t=266.0m
+update= 3750  steps=3840000  ep_ret=  143.42  succ=0.75  a_loss=-0.0069  c_loss=0.0496  ent=2.1568  t=266.7m
+  saved results/models_v2/actor_3750.pt
+update= 3760  steps=3850240  ep_ret=  187.80  succ=0.75  a_loss=-0.0093  c_loss=0.1037  ent=2.1568  t=267.4m
+update= 3770  steps=3860480  ep_ret=  156.94  succ=0.70  a_loss=-0.0078  c_loss=0.0109  ent=2.1568  t=268.2m
+update= 3780  steps=3870720  ep_ret=   69.36  succ=0.65  a_loss=-0.0146  c_loss=0.0147  ent=2.1568  t=268.9m
+update= 3790  steps=3880960  ep_ret=  179.59  succ=0.80  a_loss=-0.0091  c_loss=0.0152  ent=2.1568  t=269.7m
+update= 3800  steps=3891200  ep_ret=   -2.66  succ=0.65  a_loss=-0.0088  c_loss=0.0213  ent=2.1568  t=270.4m
+  saved results/models_v2/actor_3800.pt
+update= 3810  steps=3901440  ep_ret=  200.26  succ=0.85  a_loss=-0.0142  c_loss=0.0315  ent=2.1568  t=271.2m
+update= 3820  steps=3911680  ep_ret=  218.26  succ=0.90  a_loss=-0.0157  c_loss=0.0216  ent=2.1568  t=271.9m
+update= 3830  steps=3921920  ep_ret=  227.56  succ=0.90  a_loss=-0.0095  c_loss=0.0248  ent=2.1568  t=272.6m
+update= 3840  steps=3932160  ep_ret=  181.74  succ=0.90  a_loss=-0.0129  c_loss=0.0282  ent=2.1568  t=273.4m
+update= 3850  steps=3942400  ep_ret=  172.50  succ=0.75  a_loss=-0.0159  c_loss=0.0369  ent=2.1568  t=274.1m
+  saved results/models_v2/actor_3850.pt
+update= 3860  steps=3952640  ep_ret=  206.39  succ=0.85  a_loss=-0.0139  c_loss=0.0216  ent=2.1568  t=274.9m
+update= 3870  steps=3962880  ep_ret=  209.94  succ=0.80  a_loss=-0.0099  c_loss=0.0140  ent=2.1568  t=275.6m
+update= 3880  steps=3973120  ep_ret=  210.40  succ=0.85  a_loss=-0.0089  c_loss=0.0344  ent=2.1568  t=276.3m
+update= 3890  steps=3983360  ep_ret=  239.77  succ=0.90  a_loss=-0.0095  c_loss=0.0189  ent=2.1568  t=277.0m
+update= 3900  steps=3993600  ep_ret=  131.55  succ=0.70  a_loss=-0.0110  c_loss=0.0241  ent=2.1568  t=277.8m
+  saved results/models_v2/actor_3900.pt
+update= 3910  steps=4003840  ep_ret=  143.78  succ=0.70  a_loss=-0.0133  c_loss=0.0163  ent=2.1568  t=278.5m
+update= 3920  steps=4014080  ep_ret=  111.70  succ=0.60  a_loss=-0.0065  c_loss=0.0140  ent=2.1568  t=279.3m
+update= 3930  steps=4024320  ep_ret=  188.79  succ=0.65  a_loss=-0.0081  c_loss=0.0127  ent=2.1568  t=280.0m
+update= 3940  steps=4034560  ep_ret=  235.37  succ=0.80  a_loss=-0.0077  c_loss=0.0356  ent=2.1568  t=280.7m
+update= 3950  steps=4044800  ep_ret=  225.50  succ=0.85  a_loss=-0.0121  c_loss=0.0199  ent=2.1568  t=281.4m
+  saved results/models_v2/actor_3950.pt
+update= 3960  steps=4055040  ep_ret=  225.70  succ=0.85  a_loss=-0.0074  c_loss=0.0146  ent=2.1568  t=282.1m
+update= 3970  steps=4065280  ep_ret=  199.58  succ=0.85  a_loss=-0.0128  c_loss=0.0464  ent=2.1568  t=282.8m
+update= 3980  steps=4075520  ep_ret=  160.42  succ=0.85  a_loss=-0.0110  c_loss=0.0080  ent=2.1568  t=283.6m
+update= 3990  steps=4085760  ep_ret=  194.79  succ=0.70  a_loss=-0.0105  c_loss=0.0883  ent=2.1568  t=284.3m
+update= 4000  steps=4096000  ep_ret=  115.34  succ=0.55  a_loss=-0.0085  c_loss=0.0314  ent=2.1568  t=285.0m
+  saved results/models_v2/actor_4000.pt
+update= 4010  steps=4106240  ep_ret=  -17.28  succ=0.75  a_loss=-0.0170  c_loss=0.1260  ent=2.1568  t=285.7m
+update= 4020  steps=4116480  ep_ret=  185.25  succ=0.70  a_loss=-0.0106  c_loss=0.0428  ent=2.1568  t=286.4m
+update= 4030  steps=4126720  ep_ret=  219.76  succ=0.75  a_loss=-0.0112  c_loss=0.0232  ent=2.1568  t=287.2m
+update= 4040  steps=4136960  ep_ret=   70.66  succ=0.85  a_loss=-0.0117  c_loss=0.0117  ent=2.1568  t=287.9m
+update= 4050  steps=4147200  ep_ret=  161.34  succ=0.80  a_loss=-0.0125  c_loss=0.0129  ent=2.1568  t=288.6m
+  saved results/models_v2/actor_4050.pt
+update= 4060  steps=4157440  ep_ret=  242.36  succ=0.90  a_loss=-0.0120  c_loss=0.0205  ent=2.1568  t=289.4m
+update= 4070  steps=4167680  ep_ret=  231.52  succ=0.85  a_loss=-0.0111  c_loss=0.0131  ent=2.1568  t=290.1m
+update= 4080  steps=4177920  ep_ret=  214.62  succ=0.85  a_loss=-0.0129  c_loss=0.0132  ent=2.1568  t=290.9m
+update= 4090  steps=4188160  ep_ret=  159.88  succ=0.80  a_loss=-0.0144  c_loss=0.0432  ent=2.1568  t=291.6m
+update= 4100  steps=4198400  ep_ret=  159.64  succ=0.85  a_loss=-0.0120  c_loss=0.0135  ent=2.1568  t=292.3m
+  saved results/models_v2/actor_4100.pt
+update= 4110  steps=4208640  ep_ret=  209.32  succ=0.85  a_loss=-0.0153  c_loss=0.0239  ent=2.1568  t=293.1m
+update= 4120  steps=4218880  ep_ret=  174.83  succ=0.75  a_loss=-0.0113  c_loss=0.0103  ent=2.1568  t=293.8m
+update= 4130  steps=4229120  ep_ret=  180.62  succ=0.95  a_loss=-0.0135  c_loss=0.0424  ent=2.1568  t=294.5m
+update= 4140  steps=4239360  ep_ret=   41.27  succ=0.80  a_loss=-0.0134  c_loss=0.0225  ent=2.1568  t=295.3m
+update= 4150  steps=4249600  ep_ret=  207.96  succ=0.90  a_loss=-0.0096  c_loss=0.0133  ent=2.1568  t=296.0m
+  saved results/models_v2/actor_4150.pt
+update= 4160  steps=4259840  ep_ret=  252.73  succ=0.85  a_loss=-0.0140  c_loss=0.0881  ent=2.1568  t=296.7m
+update= 4170  steps=4270080  ep_ret=  199.22  succ=0.90  a_loss=-0.0094  c_loss=0.0326  ent=2.1568  t=297.4m
+update= 4180  steps=4280320  ep_ret=  129.44  succ=0.85  a_loss=-0.0140  c_loss=0.0220  ent=2.1568  t=298.2m
+update= 4190  steps=4290560  ep_ret=  158.30  succ=0.90  a_loss=-0.0120  c_loss=0.0266  ent=2.1568  t=299.0m
+update= 4200  steps=4300800  ep_ret=  237.11  succ=0.85  a_loss=-0.0139  c_loss=0.0257  ent=2.1568  t=299.7m
+  saved results/models_v2/actor_4200.pt
+update= 4210  steps=4311040  ep_ret=  245.62  succ=0.90  a_loss=-0.0137  c_loss=0.0198  ent=2.1568  t=300.5m
+update= 4220  steps=4321280  ep_ret=  146.32  succ=0.75  a_loss=-0.0101  c_loss=0.0237  ent=2.1568  t=301.2m
+update= 4230  steps=4331520  ep_ret=  122.57  succ=0.90  a_loss=-0.0095  c_loss=0.0330  ent=2.1568  t=302.0m
+update= 4240  steps=4341760  ep_ret=  286.35  succ=1.00  a_loss=-0.0141  c_loss=0.0207  ent=2.1568  t=302.7m
+update= 4250  steps=4352000  ep_ret=  258.09  succ=0.95  a_loss=-0.0140  c_loss=0.0355  ent=2.1568  t=303.4m
+  saved results/models_v2/actor_4250.pt
+update= 4260  steps=4362240  ep_ret=  211.56  succ=0.85  a_loss=-0.0099  c_loss=0.0106  ent=2.1568  t=304.1m
+update= 4270  steps=4372480  ep_ret=  218.47  succ=0.70  a_loss=-0.0088  c_loss=0.0641  ent=2.1568  t=304.9m
+update= 4280  steps=4382720  ep_ret=  206.55  succ=0.90  a_loss=-0.0113  c_loss=0.0222  ent=2.1568  t=305.7m
+update= 4290  steps=4392960  ep_ret=  196.91  succ=0.90  a_loss=-0.0074  c_loss=0.0329  ent=2.1568  t=306.4m
+update= 4300  steps=4403200  ep_ret=  181.90  succ=0.65  a_loss=-0.0096  c_loss=0.1269  ent=2.1568  t=307.2m
+  saved results/models_v2/actor_4300.pt
+update= 4310  steps=4413440  ep_ret=  307.59  succ=1.00  a_loss=-0.0133  c_loss=0.0133  ent=2.1568  t=308.0m
+update= 4320  steps=4423680  ep_ret=  211.96  succ=0.80  a_loss=-0.0101  c_loss=0.0138  ent=2.1568  t=308.8m
+update= 4330  steps=4433920  ep_ret=  185.58  succ=0.75  a_loss=-0.0131  c_loss=0.0264  ent=2.1568  t=309.5m
+update= 4340  steps=4444160  ep_ret=  272.05  succ=0.95  a_loss=-0.0118  c_loss=0.0351  ent=2.1568  t=310.3m
+update= 4350  steps=4454400  ep_ret=  161.42  succ=0.90  a_loss=-0.0110  c_loss=0.0265  ent=2.1568  t=311.1m
+  saved results/models_v2/actor_4350.pt
+update= 4360  steps=4464640  ep_ret=  247.76  succ=0.95  a_loss=-0.0117  c_loss=0.0212  ent=2.1568  t=311.9m
+update= 4370  steps=4474880  ep_ret=  205.35  succ=0.80  a_loss=-0.0140  c_loss=0.0194  ent=2.1568  t=312.7m
+update= 4380  steps=4485120  ep_ret=  143.27  succ=0.80  a_loss=-0.0122  c_loss=0.0286  ent=2.1568  t=313.5m
+update= 4390  steps=4495360  ep_ret=  224.97  succ=0.80  a_loss=-0.0114  c_loss=0.0116  ent=2.1568  t=314.3m
+update= 4400  steps=4505600  ep_ret=  252.59  succ=0.85  a_loss=-0.0078  c_loss=0.0243  ent=2.1568  t=315.1m
+  saved results/models_v2/actor_4400.pt
+update= 4410  steps=4515840  ep_ret=  175.28  succ=0.85  a_loss=-0.0117  c_loss=0.2002  ent=2.1568  t=315.9m
+update= 4420  steps=4526080  ep_ret=  102.01  succ=0.80  a_loss=-0.0072  c_loss=0.1094  ent=2.1568  t=316.7m
+update= 4430  steps=4536320  ep_ret=  218.21  succ=0.85  a_loss=-0.0107  c_loss=0.0176  ent=2.1568  t=317.4m
+update= 4440  steps=4546560  ep_ret=  240.13  succ=0.85  a_loss=-0.0139  c_loss=0.0424  ent=2.1568  t=318.2m
+update= 4450  steps=4556800  ep_ret=  252.60  succ=0.85  a_loss=-0.0106  c_loss=0.0533  ent=2.1568  t=319.0m
+  saved results/models_v2/actor_4450.pt
+update= 4460  steps=4567040  ep_ret=  166.20  succ=0.85  a_loss=-0.0123  c_loss=0.0696  ent=2.1568  t=319.8m
+update= 4470  steps=4577280  ep_ret=  161.09  succ=0.95  a_loss=-0.0109  c_loss=0.0356  ent=2.1568  t=320.7m
+update= 4480  steps=4587520  ep_ret=  241.08  succ=0.95  a_loss=-0.0106  c_loss=0.0123  ent=2.1568  t=321.5m
+update= 4490  steps=4597760  ep_ret=  231.61  succ=0.70  a_loss=-0.0091  c_loss=0.0199  ent=2.1568  t=322.2m
+update= 4500  steps=4608000  ep_ret=  155.22  succ=0.60  a_loss=-0.0102  c_loss=0.0127  ent=2.1568  t=323.0m
+  saved results/models_v2/actor_4500.pt
+update= 4510  steps=4618240  ep_ret=  199.31  succ=0.85  a_loss=-0.0123  c_loss=0.0131  ent=2.1568  t=323.8m
+update= 4520  steps=4628480  ep_ret=  278.47  succ=0.90  a_loss=-0.0106  c_loss=0.0478  ent=2.1568  t=324.6m
+update= 4530  steps=4638720  ep_ret=  231.11  succ=0.90  a_loss=-0.0072  c_loss=0.0186  ent=2.1568  t=325.4m
+update= 4540  steps=4648960  ep_ret=  239.60  succ=0.80  a_loss=-0.0113  c_loss=0.0169  ent=2.1568  t=326.1m
+update= 4550  steps=4659200  ep_ret=  268.59  succ=1.00  a_loss=-0.0058  c_loss=0.0803  ent=2.1568  t=326.8m
+  saved results/models_v2/actor_4550.pt
+update= 4560  steps=4669440  ep_ret=  223.12  succ=0.90  a_loss=-0.0081  c_loss=0.0167  ent=2.1568  t=327.5m
+update= 4570  steps=4679680  ep_ret=  215.95  succ=0.90  a_loss=-0.0053  c_loss=0.0144  ent=2.1568  t=328.3m
+update= 4580  steps=4689920  ep_ret=  259.03  succ=1.00  a_loss=-0.0090  c_loss=0.0130  ent=2.1568  t=329.0m
+update= 4590  steps=4700160  ep_ret=  227.33  succ=0.90  a_loss=-0.0121  c_loss=0.0389  ent=2.1568  t=329.7m
+update= 4600  steps=4710400  ep_ret=  234.01  succ=0.95  a_loss=-0.0073  c_loss=0.0124  ent=2.1568  t=330.5m
+  saved results/models_v2/actor_4600.pt
+update= 4610  steps=4720640  ep_ret=  249.94  succ=0.90  a_loss=-0.0092  c_loss=0.0175  ent=2.1568  t=331.2m
+update= 4620  steps=4730880  ep_ret=  266.52  succ=0.95  a_loss=-0.0095  c_loss=0.0150  ent=2.1568  t=332.0m
+update= 4630  steps=4741120  ep_ret=  229.52  succ=0.95  a_loss=-0.0099  c_loss=0.0151  ent=2.1568  t=332.7m
+update= 4640  steps=4751360  ep_ret=  245.33  succ=0.95  a_loss=-0.0090  c_loss=0.0240  ent=2.1568  t=333.5m
+update= 4650  steps=4761600  ep_ret=  254.54  succ=0.95  a_loss=-0.0127  c_loss=0.0148  ent=2.1568  t=334.2m
+  saved results/models_v2/actor_4650.pt
+update= 4660  steps=4771840  ep_ret=  103.48  succ=0.80  a_loss=-0.0137  c_loss=0.0800  ent=2.1568  t=335.0m
+update= 4670  steps=4782080  ep_ret=  256.17  succ=0.95  a_loss=-0.0129  c_loss=0.0238  ent=2.1568  t=335.7m
+update= 4680  steps=4792320  ep_ret=  225.26  succ=0.90  a_loss=-0.0084  c_loss=0.0323  ent=2.1568  t=336.5m
+update= 4690  steps=4802560  ep_ret=  212.52  succ=0.85  a_loss=-0.0108  c_loss=0.0229  ent=2.1568  t=337.2m
+update= 4700  steps=4812800  ep_ret=  128.32  succ=0.80  a_loss=-0.0128  c_loss=0.0611  ent=2.1568  t=337.9m
+  saved results/models_v2/actor_4700.pt
+update= 4710  steps=4823040  ep_ret=  228.99  succ=0.90  a_loss=-0.0065  c_loss=0.1194  ent=2.1568  t=338.6m
+update= 4720  steps=4833280  ep_ret=  242.49  succ=0.85  a_loss=-0.0130  c_loss=0.0174  ent=2.1568  t=339.4m
+update= 4730  steps=4843520  ep_ret=  150.30  succ=1.00  a_loss=-0.0131  c_loss=0.0298  ent=2.1568  t=340.2m
+update= 4740  steps=4853760  ep_ret=  207.63  succ=1.00  a_loss=-0.0078  c_loss=0.0142  ent=2.1568  t=340.9m
+update= 4750  steps=4864000  ep_ret=  118.02  succ=0.90  a_loss=-0.0102  c_loss=0.0208  ent=2.1568  t=341.6m
+  saved results/models_v2/actor_4750.pt
+update= 4760  steps=4874240  ep_ret=  288.51  succ=1.00  a_loss=-0.0084  c_loss=0.0131  ent=2.1568  t=342.3m
+update= 4770  steps=4884480  ep_ret=  252.70  succ=1.00  a_loss=-0.0097  c_loss=0.0130  ent=2.1568  t=343.1m
+update= 4780  steps=4894720  ep_ret=  194.84  succ=1.00  a_loss=-0.0127  c_loss=0.0245  ent=2.1568  t=343.8m
+update= 4790  steps=4904960  ep_ret=  268.69  succ=1.00  a_loss=-0.0062  c_loss=0.0096  ent=2.1568  t=344.5m
+update= 4800  steps=4915200  ep_ret=  238.32  succ=1.00  a_loss=-0.0100  c_loss=0.0369  ent=2.1568  t=345.3m
+  saved results/models_v2/actor_4800.pt
+update= 4810  steps=4925440  ep_ret=  262.54  succ=1.00  a_loss=-0.0084  c_loss=0.0102  ent=2.1568  t=346.0m
+update= 4820  steps=4935680  ep_ret=  224.90  succ=0.95  a_loss=-0.0120  c_loss=0.0379  ent=2.1568  t=346.8m
+update= 4830  steps=4945920  ep_ret=  265.35  succ=0.95  a_loss=-0.0118  c_loss=0.0127  ent=2.1568  t=347.5m
+update= 4840  steps=4956160  ep_ret=  286.53  succ=1.00  a_loss=-0.0113  c_loss=0.0119  ent=2.1568  t=348.2m
+update= 4850  steps=4966400  ep_ret=  231.56  succ=0.90  a_loss=-0.0141  c_loss=0.0221  ent=2.1568  t=349.0m
+  saved results/models_v2/actor_4850.pt
+update= 4860  steps=4976640  ep_ret=  281.53  succ=1.00  a_loss=-0.0088  c_loss=0.0129  ent=2.1568  t=349.7m
+update= 4870  steps=4986880  ep_ret=  277.51  succ=0.95  a_loss=-0.0117  c_loss=0.0241  ent=2.1568  t=350.4m
+update= 4880  steps=4997120  ep_ret=  279.17  succ=1.00  a_loss=-0.0117  c_loss=0.0162  ent=2.1568  t=351.2m
+update= 4890  steps=5007360  ep_ret=  234.72  succ=0.95  a_loss=-0.0099  c_loss=0.0113  ent=2.1568  t=351.9m
+update= 4900  steps=5017600  ep_ret=  212.25  succ=0.90  a_loss=-0.0131  c_loss=0.0146  ent=2.1568  t=352.6m
+  saved results/models_v2/actor_4900.pt
+update= 4910  steps=5027840  ep_ret=  196.54  succ=0.95  a_loss=-0.0078  c_loss=0.0148  ent=2.1568  t=353.4m
+update= 4920  steps=5038080  ep_ret=  225.50  succ=0.95  a_loss=-0.0125  c_loss=0.0115  ent=2.1568  t=354.1m
+update= 4930  steps=5048320  ep_ret=  289.96  succ=1.00  a_loss=-0.0104  c_loss=0.0510  ent=2.1568  t=354.9m
+update= 4940  steps=5058560  ep_ret=  214.25  succ=1.00  a_loss=-0.0087  c_loss=0.0100  ent=2.1568  t=355.7m
+update= 4950  steps=5068800  ep_ret=  274.10  succ=1.00  a_loss=-0.0124  c_loss=0.0106  ent=2.1568  t=356.5m
+  saved results/models_v2/actor_4950.pt
+update= 4960  steps=5079040  ep_ret=  251.11  succ=0.90  a_loss=-0.0103  c_loss=0.0102  ent=2.1568  t=357.3m
+update= 4970  steps=5089280  ep_ret=  293.06  succ=1.00  a_loss=-0.0127  c_loss=0.0224  ent=2.1568  t=358.1m
+update= 4980  steps=5099520  ep_ret=  206.04  succ=0.90  a_loss=-0.0098  c_loss=0.0150  ent=2.1568  t=358.9m
+update= 4990  steps=5109760  ep_ret=  282.82  succ=1.00  a_loss=-0.0085  c_loss=0.0184  ent=2.1568  t=359.7m
+update= 5000  steps=5120000  ep_ret=  214.86  succ=0.95  a_loss=-0.0084  c_loss=0.0084  ent=2.1568  t=360.5m
+  saved results/models_v2/actor_5000.pt
+update= 5010  steps=5130240  ep_ret=  205.35  succ=0.95  a_loss=-0.0072  c_loss=0.0197  ent=2.1568  t=361.3m
+update= 5020  steps=5140480  ep_ret=  204.19  succ=1.00  a_loss=-0.0121  c_loss=0.0129  ent=2.1568  t=362.1m
+update= 5030  steps=5150720  ep_ret=  277.11  succ=1.00  a_loss=-0.0088  c_loss=0.0122  ent=2.1568  t=362.9m
+update= 5040  steps=5160960  ep_ret=  289.54  succ=1.00  a_loss=-0.0088  c_loss=0.0190  ent=2.1568  t=363.6m
+update= 5050  steps=5171200  ep_ret=  150.10  succ=0.85  a_loss=-0.0102  c_loss=0.0095  ent=2.1568  t=364.4m
+  saved results/models_v2/actor_5050.pt
+update= 5060  steps=5181440  ep_ret=  271.23  succ=1.00  a_loss=-0.0138  c_loss=0.0156  ent=2.1568  t=365.2m
+update= 5070  steps=5191680  ep_ret=  279.16  succ=1.00  a_loss=-0.0100  c_loss=0.0214  ent=2.1568  t=366.0m
+update= 5080  steps=5201920  ep_ret=  269.95  succ=1.00  a_loss=-0.0088  c_loss=0.0201  ent=2.1568  t=366.7m
+update= 5090  steps=5212160  ep_ret=  127.44  succ=1.00  a_loss=-0.0074  c_loss=0.0172  ent=2.1568  t=367.5m
+update= 5100  steps=5222400  ep_ret=  233.40  succ=0.95  a_loss=-0.0119  c_loss=0.0263  ent=2.1568  t=368.3m
+  saved results/models_v2/actor_5100.pt
+update= 5110  steps=5232640  ep_ret=  202.42  succ=1.00  a_loss=-0.0100  c_loss=0.0138  ent=2.1568  t=369.1m
+update= 5120  steps=5242880  ep_ret=  293.54  succ=1.00  a_loss=-0.0084  c_loss=0.0099  ent=2.1568  t=369.9m
+update= 5130  steps=5253120  ep_ret=  268.93  succ=1.00  a_loss=-0.0115  c_loss=0.0098  ent=2.1568  t=370.6m
+update= 5140  steps=5263360  ep_ret=  304.21  succ=1.00  a_loss=-0.0102  c_loss=0.0081  ent=2.1568  t=371.4m
+update= 5150  steps=5273600  ep_ret=  186.61  succ=0.95  a_loss=-0.0108  c_loss=0.0120  ent=2.1568  t=372.2m
+  saved results/models_v2/actor_5150.pt
+update= 5160  steps=5283840  ep_ret=  267.23  succ=1.00  a_loss=-0.0076  c_loss=0.0163  ent=2.1568  t=373.0m
+update= 5170  steps=5294080  ep_ret=  275.71  succ=0.95  a_loss=-0.0100  c_loss=0.0105  ent=2.1568  t=373.7m
+update= 5180  steps=5304320  ep_ret=  250.41  succ=1.00  a_loss=-0.0076  c_loss=0.0165  ent=2.1568  t=374.5m
+update= 5190  steps=5314560  ep_ret=  256.39  succ=0.95  a_loss=-0.0105  c_loss=0.0186  ent=2.1568  t=375.3m
+update= 5200  steps=5324800  ep_ret=  184.52  succ=0.95  a_loss=-0.0107  c_loss=0.0119  ent=2.1568  t=376.0m
+  saved results/models_v2/actor_5200.pt
+update= 5210  steps=5335040  ep_ret=  224.90  succ=0.95  a_loss=-0.0101  c_loss=0.0574  ent=2.1568  t=376.8m
+update= 5220  steps=5345280  ep_ret=  197.13  succ=0.90  a_loss=-0.0117  c_loss=0.0399  ent=2.1568  t=377.6m
+update= 5230  steps=5355520  ep_ret=  239.93  succ=1.00  a_loss=-0.0113  c_loss=0.0162  ent=2.1568  t=378.3m
+update= 5240  steps=5365760  ep_ret=  258.62  succ=1.00  a_loss=-0.0086  c_loss=0.0129  ent=2.1568  t=379.1m
+update= 5250  steps=5376000  ep_ret=  233.17  succ=1.00  a_loss=-0.0109  c_loss=0.0162  ent=2.1568  t=379.8m
+  saved results/models_v2/actor_5250.pt
+update= 5260  steps=5386240  ep_ret=  240.58  succ=0.95  a_loss=-0.0103  c_loss=0.0169  ent=2.1568  t=380.5m
+update= 5270  steps=5396480  ep_ret=  217.97  succ=0.95  a_loss=-0.0094  c_loss=0.0095  ent=2.1568  t=381.2m
+update= 5280  steps=5406720  ep_ret=  239.08  succ=1.00  a_loss=-0.0110  c_loss=0.0161  ent=2.1568  t=381.9m
+update= 5290  steps=5416960  ep_ret=  129.12  succ=1.00  a_loss=-0.0128  c_loss=0.0101  ent=2.1568  t=382.6m
+update= 5300  steps=5427200  ep_ret=  204.75  succ=0.90  a_loss=-0.0101  c_loss=0.0435  ent=2.1568  t=383.4m
+  saved results/models_v2/actor_5300.pt
+update= 5310  steps=5437440  ep_ret=  272.77  succ=1.00  a_loss=-0.0081  c_loss=0.0098  ent=2.1568  t=384.1m
+update= 5320  steps=5447680  ep_ret=  199.05  succ=0.95  a_loss=-0.0044  c_loss=0.0112  ent=2.1568  t=384.8m
+update= 5330  steps=5457920  ep_ret=  275.28  succ=1.00  a_loss=-0.0095  c_loss=0.0102  ent=2.1568  t=385.5m
+update= 5340  steps=5468160  ep_ret=  255.58  succ=0.95  a_loss=-0.0090  c_loss=0.0272  ent=2.1568  t=386.2m
+update= 5350  steps=5478400  ep_ret=  232.17  succ=0.95  a_loss=-0.0085  c_loss=0.0096  ent=2.1568  t=387.0m
+  saved results/models_v2/actor_5350.pt
+update= 5360  steps=5488640  ep_ret=  175.15  succ=0.95  a_loss=-0.0109  c_loss=0.0668  ent=2.1568  t=387.7m
+update= 5370  steps=5498880  ep_ret=  259.69  succ=1.00  a_loss=-0.0084  c_loss=0.0093  ent=2.1568  t=388.4m
+update= 5380  steps=5509120  ep_ret=  235.96  succ=1.00  a_loss=-0.0077  c_loss=0.0100  ent=2.1568  t=389.1m
+update= 5390  steps=5519360  ep_ret=  251.15  succ=0.95  a_loss=-0.0100  c_loss=0.0271  ent=2.1568  t=389.9m
+update= 5400  steps=5529600  ep_ret=   56.92  succ=1.00  a_loss=-0.0099  c_loss=0.0442  ent=2.1568  t=390.7m
+  saved results/models_v2/actor_5400.pt
+update= 5410  steps=5539840  ep_ret=  302.13  succ=1.00  a_loss=-0.0089  c_loss=0.0085  ent=2.1568  t=391.4m
+update= 5420  steps=5550080  ep_ret=  241.87  succ=0.95  a_loss=-0.0119  c_loss=0.0239  ent=2.1568  t=392.2m
+update= 5430  steps=5560320  ep_ret=  137.90  succ=0.95  a_loss=-0.0091  c_loss=0.0397  ent=2.1568  t=392.9m
+update= 5440  steps=5570560  ep_ret=  188.69  succ=0.95  a_loss=-0.0103  c_loss=0.0128  ent=2.1568  t=393.7m
+update= 5450  steps=5580800  ep_ret=  230.02  succ=0.95  a_loss=-0.0102  c_loss=0.1113  ent=2.1568  t=394.4m
+  saved results/models_v2/actor_5450.pt
+update= 5460  steps=5591040  ep_ret=  263.05  succ=0.95  a_loss=-0.0104  c_loss=0.0186  ent=2.1568  t=395.1m
+update= 5470  steps=5601280  ep_ret=  298.37  succ=1.00  a_loss=-0.0079  c_loss=0.0208  ent=2.1568  t=395.9m
+update= 5480  steps=5611520  ep_ret=  253.16  succ=0.95  a_loss=-0.0108  c_loss=0.0265  ent=2.1568  t=396.6m
+update= 5490  steps=5621760  ep_ret=  180.77  succ=1.00  a_loss=-0.0109  c_loss=0.0155  ent=2.1568  t=397.4m
+update= 5500  steps=5632000  ep_ret=  261.69  succ=0.95  a_loss=-0.0107  c_loss=0.0255  ent=2.1568  t=398.1m
+  saved results/models_v2/actor_5500.pt
+update= 5510  steps=5642240  ep_ret=  297.60  succ=1.00  a_loss=-0.0088  c_loss=0.0104  ent=2.1568  t=398.9m
+update= 5520  steps=5652480  ep_ret=  268.23  succ=1.00  a_loss=-0.0066  c_loss=0.0084  ent=2.1568  t=399.6m
+update= 5530  steps=5662720  ep_ret=  245.15  succ=1.00  a_loss=-0.0109  c_loss=0.0143  ent=2.1568  t=400.4m
+update= 5540  steps=5672960  ep_ret=  253.30  succ=1.00  a_loss=-0.0124  c_loss=0.0121  ent=2.1568  t=401.1m
+update= 5550  steps=5683200  ep_ret=  248.23  succ=0.90  a_loss=-0.0103  c_loss=0.0087  ent=2.1568  t=401.8m
+  saved results/models_v2/actor_5550.pt
+update= 5560  steps=5693440  ep_ret=  178.38  succ=0.95  a_loss=-0.0086  c_loss=0.0427  ent=2.1568  t=402.6m
+update= 5570  steps=5703680  ep_ret=  232.63  succ=0.95  a_loss=-0.0073  c_loss=0.0119  ent=2.1568  t=403.3m
+update= 5580  steps=5713920  ep_ret=  261.09  succ=0.95  a_loss=-0.0085  c_loss=0.0120  ent=2.1568  t=404.0m
+update= 5590  steps=5724160  ep_ret=  227.80  succ=1.00  a_loss=-0.0062  c_loss=0.0137  ent=2.1568  t=404.8m
+update= 5600  steps=5734400  ep_ret=  292.50  succ=1.00  a_loss=-0.0082  c_loss=0.0088  ent=2.1568  t=405.5m
+  saved results/models_v2/actor_5600.pt
+update= 5610  steps=5744640  ep_ret=  192.17  succ=1.00  a_loss=-0.0087  c_loss=0.0094  ent=2.1568  t=406.3m
+update= 5620  steps=5754880  ep_ret=  204.05  succ=1.00  a_loss=-0.0110  c_loss=0.0127  ent=2.1568  t=407.0m
+update= 5630  steps=5765120  ep_ret=  193.80  succ=0.95  a_loss=-0.0090  c_loss=0.0191  ent=2.1568  t=407.7m
+update= 5640  steps=5775360  ep_ret=  281.43  succ=1.00  a_loss=-0.0072  c_loss=0.0111  ent=2.1568  t=408.5m
+update= 5650  steps=5785600  ep_ret=  247.15  succ=1.00  a_loss=-0.0084  c_loss=0.0074  ent=2.1568  t=409.2m
+  saved results/models_v2/actor_5650.pt
+update= 5660  steps=5795840  ep_ret=  193.64  succ=1.00  a_loss=-0.0124  c_loss=0.0211  ent=2.1568  t=410.0m
+update= 5670  steps=5806080  ep_ret=  290.25  succ=1.00  a_loss=-0.0083  c_loss=0.0140  ent=2.1568  t=410.7m
+update= 5680  steps=5816320  ep_ret=  273.33  succ=1.00  a_loss=-0.0120  c_loss=0.0085  ent=2.1568  t=411.4m
+update= 5690  steps=5826560  ep_ret=  286.86  succ=1.00  a_loss=-0.0090  c_loss=0.0101  ent=2.1568  t=412.2m
+update= 5700  steps=5836800  ep_ret=  293.77  succ=1.00  a_loss=-0.0081  c_loss=0.0077  ent=2.1568  t=412.9m
+  saved results/models_v2/actor_5700.pt
+update= 5710  steps=5847040  ep_ret=  307.88  succ=1.00  a_loss=-0.0109  c_loss=0.0112  ent=2.1568  t=413.6m
+update= 5720  steps=5857280  ep_ret=  169.92  succ=0.95  a_loss=-0.0051  c_loss=0.0060  ent=2.1568  t=414.4m
+update= 5730  steps=5867520  ep_ret=  294.36  succ=1.00  a_loss=-0.0123  c_loss=0.0164  ent=2.1568  t=415.1m
+update= 5740  steps=5877760  ep_ret=  286.78  succ=1.00  a_loss=-0.0097  c_loss=0.0101  ent=2.1568  t=415.8m
+update= 5750  steps=5888000  ep_ret=  192.40  succ=1.00  a_loss=-0.0080  c_loss=0.0109  ent=2.1568  t=416.6m
+  saved results/models_v2/actor_5750.pt
+update= 5760  steps=5898240  ep_ret=  287.03  succ=1.00  a_loss=-0.0106  c_loss=0.0088  ent=2.1568  t=417.3m
+update= 5770  steps=5908480  ep_ret=  276.65  succ=1.00  a_loss=-0.0074  c_loss=0.0084  ent=2.1568  t=418.0m
+update= 5780  steps=5918720  ep_ret=  274.27  succ=1.00  a_loss=-0.0082  c_loss=0.0727  ent=2.1568  t=418.7m
+update= 5790  steps=5928960  ep_ret=  281.95  succ=1.00  a_loss=-0.0086  c_loss=0.0105  ent=2.1568  t=419.4m
+update= 5800  steps=5939200  ep_ret=  241.73  succ=1.00  a_loss=-0.0098  c_loss=0.0499  ent=2.1568  t=420.2m
+  saved results/models_v2/actor_5800.pt
+update= 5810  steps=5949440  ep_ret=  291.90  succ=1.00  a_loss=-0.0116  c_loss=0.0083  ent=2.1568  t=420.9m
+update= 5820  steps=5959680  ep_ret=  209.20  succ=1.00  a_loss=-0.0095  c_loss=0.0134  ent=2.1568  t=421.6m
+update= 5830  steps=5969920  ep_ret=  291.00  succ=1.00  a_loss=-0.0100  c_loss=0.0180  ent=2.1568  t=422.3m
+update= 5840  steps=5980160  ep_ret=  308.37  succ=1.00  a_loss=-0.0088  c_loss=0.0215  ent=2.1568  t=423.0m
+update= 5850  steps=5990400  ep_ret=  267.50  succ=1.00  a_loss=-0.0128  c_loss=0.0135  ent=2.1568  t=423.7m
+  saved results/models_v2/actor_5850.pt
+update= 5860  steps=6000640  ep_ret=  258.64  succ=1.00  a_loss=-0.0077  c_loss=0.0090  ent=2.1568  t=424.4m
+update= 5870  steps=6010880  ep_ret=  238.59  succ=1.00  a_loss=0.0569  c_loss=0.0137  ent=2.1568  t=425.1m
+update= 5880  steps=6021120  ep_ret=  227.02  succ=1.00  a_loss=-0.0116  c_loss=0.0403  ent=2.1568  t=425.8m
+update= 5890  steps=6031360  ep_ret=  166.94  succ=0.95  a_loss=-0.0079  c_loss=0.0105  ent=2.1568  t=431.7m
+update= 5900  steps=6041600  ep_ret=  220.70  succ=1.00  a_loss=-0.0102  c_loss=0.0163  ent=2.1568  t=456.6m
+  saved results/models_v2/actor_5900.pt
+update= 5910  steps=6051840  ep_ret=  252.45  succ=0.95  a_loss=-0.0110  c_loss=0.0330  ent=2.1568  t=462.8m
+update= 5920  steps=6062080  ep_ret=  287.86  succ=1.00  a_loss=-0.0076  c_loss=0.0088  ent=2.1568  t=465.1m
+update= 5930  steps=6072320  ep_ret=  251.42  succ=1.00  a_loss=-0.0092  c_loss=0.0296  ent=2.1568  t=505.5m
+update= 5940  steps=6082560  ep_ret=  301.77  succ=1.00  a_loss=-0.0075  c_loss=0.0091  ent=2.1568  t=511.1m
+update= 5950  steps=6092800  ep_ret=  308.97  succ=1.00  a_loss=-0.0105  c_loss=0.0078  ent=2.1568  t=528.9m
+  saved results/models_v2/actor_5950.pt
+update= 5960  steps=6103040  ep_ret=  289.34  succ=1.00  a_loss=-0.0112  c_loss=0.0089  ent=2.1568  t=529.6m
+update= 5970  steps=6113280  ep_ret=  281.48  succ=1.00  a_loss=-0.0055  c_loss=0.0059  ent=2.1568  t=530.3m
+update= 5980  steps=6123520  ep_ret=  207.69  succ=1.00  a_loss=-0.0087  c_loss=0.0253  ent=2.1568  t=531.1m
+update= 5990  steps=6133760  ep_ret=  300.65  succ=1.00  a_loss=-0.0073  c_loss=0.0264  ent=2.1568  t=531.8m
+update= 6000  steps=6144000  ep_ret=  257.56  succ=0.95  a_loss=-0.0089  c_loss=0.0122  ent=2.1568  t=532.5m
+  saved results/models_v2/actor_6000.pt
+update= 6010  steps=6154240  ep_ret=  301.81  succ=1.00  a_loss=0.0103  c_loss=0.0101  ent=2.1568  t=533.2m
+update= 6020  steps=6164480  ep_ret=  300.08  succ=1.00  a_loss=-0.0056  c_loss=0.0079  ent=2.1568  t=534.0m
+update= 6030  steps=6174720  ep_ret=  295.70  succ=1.00  a_loss=-0.0085  c_loss=0.0147  ent=2.1568  t=534.7m
+update= 6040  steps=6184960  ep_ret=  304.22  succ=1.00  a_loss=-0.0101  c_loss=0.0062  ent=2.1568  t=535.4m
+update= 6050  steps=6195200  ep_ret=  297.27  succ=1.00  a_loss=-0.0073  c_loss=0.0073  ent=2.1568  t=536.1m
+  saved results/models_v2/actor_6050.pt
+update= 6060  steps=6205440  ep_ret=  294.94  succ=1.00  a_loss=-0.0084  c_loss=0.0094  ent=2.1568  t=536.8m
+update= 6070  steps=6215680  ep_ret=  299.89  succ=1.00  a_loss=-0.0083  c_loss=0.0087  ent=2.1568  t=537.6m
+update= 6080  steps=6225920  ep_ret=  256.04  succ=1.00  a_loss=-0.0070  c_loss=0.0095  ent=2.1568  t=538.3m
+update= 6090  steps=6236160  ep_ret=  290.67  succ=1.00  a_loss=-0.0075  c_loss=0.0108  ent=2.1568  t=539.0m
+update= 6100  steps=6246400  ep_ret=  293.66  succ=1.00  a_loss=-0.0095  c_loss=0.0107  ent=2.1568  t=539.7m
+  saved results/models_v2/actor_6100.pt
+update= 6110  steps=6256640  ep_ret=  294.59  succ=1.00  a_loss=-0.0094  c_loss=0.0165  ent=2.1568  t=540.4m
+update= 6120  steps=6266880  ep_ret=  279.53  succ=1.00  a_loss=-0.0099  c_loss=0.0144  ent=2.1568  t=541.2m
+update= 6130  steps=6277120  ep_ret=  301.09  succ=1.00  a_loss=-0.0078  c_loss=0.0064  ent=2.1568  t=541.9m
+update= 6140  steps=6287360  ep_ret=  302.28  succ=1.00  a_loss=-0.0071  c_loss=0.0109  ent=2.1568  t=542.6m
+update= 6150  steps=6297600  ep_ret=  253.52  succ=1.00  a_loss=-0.0071  c_loss=0.0138  ent=2.1568  t=543.3m
+  saved results/models_v2/actor_6150.pt
+update= 6160  steps=6307840  ep_ret=  182.35  succ=1.00  a_loss=-0.0082  c_loss=0.0080  ent=2.1568  t=544.1m
+update= 6170  steps=6318080  ep_ret=  289.15  succ=1.00  a_loss=-0.0061  c_loss=0.0123  ent=2.1568  t=544.8m
+update= 6180  steps=6328320  ep_ret=  284.55  succ=1.00  a_loss=-0.0088  c_loss=0.0150  ent=2.1568  t=545.5m
+update= 6190  steps=6338560  ep_ret=  289.64  succ=1.00  a_loss=-0.0123  c_loss=0.0407  ent=2.1568  t=546.3m
+update= 6200  steps=6348800  ep_ret=  283.68  succ=1.00  a_loss=-0.0067  c_loss=0.0078  ent=2.1568  t=547.0m
+  saved results/models_v2/actor_6200.pt
+update= 6210  steps=6359040  ep_ret=  206.63  succ=1.00  a_loss=-0.0097  c_loss=0.0091  ent=2.1568  t=547.7m
+update= 6220  steps=6369280  ep_ret=  291.85  succ=1.00  a_loss=-0.0096  c_loss=0.0087  ent=2.1568  t=548.5m
+update= 6230  steps=6379520  ep_ret=  285.32  succ=1.00  a_loss=-0.0080  c_loss=0.0124  ent=2.1568  t=549.2m
+update= 6240  steps=6389760  ep_ret=  289.87  succ=1.00  a_loss=-0.0101  c_loss=0.0119  ent=2.1568  t=549.9m
+update= 6250  steps=6400000  ep_ret=  250.55  succ=1.00  a_loss=-0.0088  c_loss=0.0171  ent=2.1568  t=550.6m
+  saved results/models_v2/actor_6250.pt
+update= 6260  steps=6410240  ep_ret=  272.63  succ=1.00  a_loss=-0.0113  c_loss=0.0199  ent=2.1568  t=551.4m
+update= 6270  steps=6420480  ep_ret=  262.04  succ=1.00  a_loss=-0.0059  c_loss=0.0075  ent=2.1568  t=552.1m
+update= 6280  steps=6430720  ep_ret=  286.58  succ=1.00  a_loss=-0.0084  c_loss=0.0064  ent=2.1568  t=552.9m
+update= 6290  steps=6440960  ep_ret=  282.17  succ=1.00  a_loss=-0.0063  c_loss=0.0148  ent=2.1568  t=553.6m
+update= 6300  steps=6451200  ep_ret=  164.57  succ=0.95  a_loss=-0.0102  c_loss=0.0270  ent=2.1568  t=554.3m
+  saved results/models_v2/actor_6300.pt
+update= 6310  steps=6461440  ep_ret=  279.96  succ=1.00  a_loss=-0.0116  c_loss=0.0115  ent=2.1568  t=555.1m
+update= 6320  steps=6471680  ep_ret=  202.88  succ=1.00  a_loss=-0.0063  c_loss=0.0118  ent=2.1568  t=555.8m
+update= 6330  steps=6481920  ep_ret=  267.84  succ=0.95  a_loss=-0.0083  c_loss=0.0178  ent=2.1568  t=556.5m
+update= 6340  steps=6492160  ep_ret=  277.84  succ=1.00  a_loss=-0.0059  c_loss=0.0092  ent=2.1568  t=557.3m
+update= 6350  steps=6502400  ep_ret=  257.52  succ=1.00  a_loss=-0.0087  c_loss=0.0104  ent=2.1568  t=558.0m
+  saved results/models_v2/actor_6350.pt
+update= 6360  steps=6512640  ep_ret=  292.37  succ=1.00  a_loss=-0.0110  c_loss=0.0212  ent=2.1568  t=558.7m
+update= 6370  steps=6522880  ep_ret=  284.44  succ=1.00  a_loss=-0.0078  c_loss=0.0065  ent=2.1568  t=559.5m
+update= 6380  steps=6533120  ep_ret=  283.55  succ=1.00  a_loss=-0.0086  c_loss=0.0078  ent=2.1568  t=560.2m
+update= 6390  steps=6543360  ep_ret=  276.41  succ=1.00  a_loss=-0.0058  c_loss=0.0098  ent=2.1568  t=560.9m
+update= 6400  steps=6553600  ep_ret=  253.34  succ=1.00  a_loss=-0.0052  c_loss=0.0077  ent=2.1568  t=561.7m
+  saved results/models_v2/actor_6400.pt
+update= 6410  steps=6563840  ep_ret=  256.17  succ=0.95  a_loss=-0.0077  c_loss=0.0084  ent=2.1568  t=562.4m
+update= 6420  steps=6574080  ep_ret=  286.04  succ=1.00  a_loss=-0.0084  c_loss=0.0100  ent=2.1568  t=563.1m
+update= 6430  steps=6584320  ep_ret=  296.34  succ=1.00  a_loss=-0.0075  c_loss=0.0103  ent=2.1568  t=563.9m
+update= 6440  steps=6594560  ep_ret=  259.39  succ=1.00  a_loss=-0.0107  c_loss=0.0073  ent=2.1568  t=564.6m
+update= 6450  steps=6604800  ep_ret=  269.69  succ=1.00  a_loss=-0.0084  c_loss=0.0209  ent=2.1568  t=565.3m
+  saved results/models_v2/actor_6450.pt
+update= 6460  steps=6615040  ep_ret=  269.90  succ=1.00  a_loss=-0.0087  c_loss=0.0098  ent=2.1568  t=566.1m
+update= 6470  steps=6625280  ep_ret=  181.63  succ=1.00  a_loss=-0.0071  c_loss=0.0082  ent=2.1568  t=566.8m
+update= 6480  steps=6635520  ep_ret=  272.76  succ=0.95  a_loss=-0.0085  c_loss=0.0255  ent=2.1568  t=567.5m
+update= 6490  steps=6645760  ep_ret=  224.06  succ=1.00  a_loss=-0.0090  c_loss=0.0646  ent=2.1568  t=568.3m
+update= 6500  steps=6656000  ep_ret=  274.67  succ=1.00  a_loss=-0.0122  c_loss=0.0201  ent=2.1568  t=569.0m
+  saved results/models_v2/actor_6500.pt
+update= 6510  steps=6666240  ep_ret=  228.35  succ=1.00  a_loss=-0.0056  c_loss=0.0185  ent=2.1568  t=569.7m
+update= 6520  steps=6676480  ep_ret=  284.37  succ=0.95  a_loss=-0.0081  c_loss=0.0091  ent=2.1568  t=570.5m
+update= 6530  steps=6686720  ep_ret=  291.36  succ=1.00  a_loss=-0.0071  c_loss=0.0079  ent=2.1568  t=571.2m
+update= 6540  steps=6696960  ep_ret=  291.19  succ=1.00  a_loss=-0.0051  c_loss=0.0074  ent=2.1568  t=571.9m
+update= 6550  steps=6707200  ep_ret=  221.59  succ=1.00  a_loss=-0.0029  c_loss=0.0078  ent=2.1568  t=572.7m
+  saved results/models_v2/actor_6550.pt
+update= 6560  steps=6717440  ep_ret=  203.68  succ=1.00  a_loss=-0.0081  c_loss=0.0354  ent=2.1568  t=573.4m
+update= 6570  steps=6727680  ep_ret=  260.95  succ=1.00  a_loss=-0.0084  c_loss=0.0118  ent=2.1568  t=574.1m
+update= 6580  steps=6737920  ep_ret=  295.05  succ=1.00  a_loss=-0.0083  c_loss=0.0093  ent=2.1568  t=574.9m
+update= 6590  steps=6748160  ep_ret=  302.65  succ=1.00  a_loss=-0.0066  c_loss=0.0073  ent=2.1568  t=575.6m
+update= 6600  steps=6758400  ep_ret=  273.68  succ=1.00  a_loss=-0.0046  c_loss=0.0059  ent=2.1568  t=576.3m
+  saved results/models_v2/actor_6600.pt
+update= 6610  steps=6768640  ep_ret=  232.88  succ=1.00  a_loss=-0.0090  c_loss=0.0175  ent=2.1568  t=577.1m
+update= 6620  steps=6778880  ep_ret=  240.63  succ=1.00  a_loss=-0.0075  c_loss=0.0166  ent=2.1568  t=577.8m
+update= 6630  steps=6789120  ep_ret=  268.34  succ=1.00  a_loss=-0.0066  c_loss=0.0094  ent=2.1568  t=578.5m
+update= 6640  steps=6799360  ep_ret=  300.33  succ=1.00  a_loss=-0.0087  c_loss=0.0114  ent=2.1568  t=579.3m
+update= 6650  steps=6809600  ep_ret=  291.09  succ=1.00  a_loss=-0.0101  c_loss=0.0122  ent=2.1568  t=580.0m
+  saved results/models_v2/actor_6650.pt
+update= 6660  steps=6819840  ep_ret=  303.79  succ=1.00  a_loss=-0.0082  c_loss=0.0072  ent=2.1568  t=580.7m
+update= 6670  steps=6830080  ep_ret=  285.83  succ=1.00  a_loss=-0.0101  c_loss=0.0119  ent=2.1568  t=581.5m
+update= 6680  steps=6840320  ep_ret=  306.06  succ=1.00  a_loss=-0.0082  c_loss=0.0106  ent=2.1568  t=582.2m
+update= 6690  steps=6850560  ep_ret=  279.45  succ=1.00  a_loss=-0.0072  c_loss=0.0081  ent=2.1568  t=582.9m
+update= 6700  steps=6860800  ep_ret=  269.69  succ=1.00  a_loss=-0.0065  c_loss=0.0116  ent=2.1568  t=583.6m
+  saved results/models_v2/actor_6700.pt
+update= 6710  steps=6871040  ep_ret=  302.24  succ=1.00  a_loss=-0.0079  c_loss=0.0109  ent=2.1568  t=584.4m
+update= 6720  steps=6881280  ep_ret=  279.06  succ=1.00  a_loss=-0.0102  c_loss=0.0063  ent=2.1568  t=585.1m
+update= 6730  steps=6891520  ep_ret=  285.58  succ=1.00  a_loss=-0.0105  c_loss=0.0123  ent=2.1568  t=585.9m
+update= 6740  steps=6901760  ep_ret=  278.40  succ=1.00  a_loss=-0.0086  c_loss=0.0151  ent=2.1568  t=586.6m
+update= 6750  steps=6912000  ep_ret=  271.85  succ=1.00  a_loss=-0.0092  c_loss=0.0143  ent=2.1568  t=587.3m
+  saved results/models_v2/actor_6750.pt
+update= 6760  steps=6922240  ep_ret=  309.59  succ=1.00  a_loss=-0.0113  c_loss=0.0139  ent=2.1568  t=588.1m
+update= 6770  steps=6932480  ep_ret=  300.02  succ=1.00  a_loss=-0.0083  c_loss=0.0077  ent=2.1568  t=588.8m
+update= 6780  steps=6942720  ep_ret=  303.05  succ=1.00  a_loss=-0.0074  c_loss=0.0114  ent=2.1568  t=589.5m
+update= 6790  steps=6952960  ep_ret=  258.44  succ=1.00  a_loss=-0.0090  c_loss=0.0135  ent=2.1568  t=590.3m
+update= 6800  steps=6963200  ep_ret=  300.76  succ=1.00  a_loss=-0.0087  c_loss=0.0106  ent=2.1568  t=591.0m
+  saved results/models_v2/actor_6800.pt
+update= 6810  steps=6973440  ep_ret=  277.17  succ=1.00  a_loss=-0.0085  c_loss=0.0478  ent=2.1568  t=591.7m
+update= 6820  steps=6983680  ep_ret=  269.62  succ=1.00  a_loss=-0.0043  c_loss=0.0492  ent=2.1568  t=592.5m
+update= 6830  steps=6993920  ep_ret=  273.81  succ=1.00  a_loss=-0.0088  c_loss=0.0123  ent=2.1568  t=593.2m
+update= 6840  steps=7004160  ep_ret=  201.16  succ=1.00  a_loss=-0.0095  c_loss=0.0558  ent=2.1568  t=593.9m
+update= 6850  steps=7014400  ep_ret=  277.78  succ=1.00  a_loss=-0.0095  c_loss=0.0240  ent=2.1568  t=594.7m
+  saved results/models_v2/actor_6850.pt
+update= 6860  steps=7024640  ep_ret=  215.40  succ=1.00  a_loss=-0.0109  c_loss=0.0542  ent=2.1568  t=595.4m
+update= 6870  steps=7034880  ep_ret=  240.83  succ=1.00  a_loss=-0.0053  c_loss=0.0103  ent=2.1568  t=596.2m
+update= 6880  steps=7045120  ep_ret=  313.35  succ=1.00  a_loss=-0.0091  c_loss=0.0086  ent=2.1568  t=596.9m
+update= 6890  steps=7055360  ep_ret=  157.11  succ=1.00  a_loss=-0.0052  c_loss=0.0087  ent=2.1568  t=597.6m
+update= 6900  steps=7065600  ep_ret=  289.01  succ=1.00  a_loss=-0.0066  c_loss=0.0068  ent=2.1568  t=598.4m
+  saved results/models_v2/actor_6900.pt
+update= 6910  steps=7075840  ep_ret=  290.02  succ=1.00  a_loss=-0.0071  c_loss=0.0074  ent=2.1568  t=599.1m
+update= 6920  steps=7086080  ep_ret=  263.65  succ=1.00  a_loss=-0.0068  c_loss=0.0068  ent=2.1568  t=599.8m
+update= 6930  steps=7096320  ep_ret=  267.25  succ=1.00  a_loss=-0.0081  c_loss=0.0258  ent=2.1568  t=600.6m
+update= 6940  steps=7106560  ep_ret=  245.00  succ=1.00  a_loss=-0.0086  c_loss=0.0069  ent=2.1568  t=601.3m
+update= 6950  steps=7116800  ep_ret=  145.20  succ=1.00  a_loss=-0.0078  c_loss=0.0419  ent=2.1568  t=602.0m
+  saved results/models_v2/actor_6950.pt
+update= 6960  steps=7127040  ep_ret=  316.17  succ=1.00  a_loss=-0.0073  c_loss=0.0219  ent=2.1568  t=602.8m
+update= 6970  steps=7137280  ep_ret=  252.59  succ=1.00  a_loss=-0.0095  c_loss=0.0296  ent=2.1568  t=603.5m
+update= 6980  steps=7147520  ep_ret=  300.09  succ=1.00  a_loss=-0.0084  c_loss=0.0099  ent=2.1568  t=604.2m
+update= 6990  steps=7157760  ep_ret=  293.63  succ=1.00  a_loss=-0.0059  c_loss=0.0057  ent=2.1568  t=605.0m
+update= 7000  steps=7168000  ep_ret=  290.83  succ=1.00  a_loss=-0.0109  c_loss=0.0091  ent=2.1568  t=605.7m
+  saved results/models_v2/actor_7000.pt
+update= 7010  steps=7178240  ep_ret=  272.79  succ=1.00  a_loss=-0.0082  c_loss=0.0081  ent=2.1568  t=606.5m
+update= 7020  steps=7188480  ep_ret=  244.95  succ=1.00  a_loss=-0.0079  c_loss=0.0068  ent=2.1568  t=607.2m
+update= 7030  steps=7198720  ep_ret=  235.87  succ=1.00  a_loss=-0.0067  c_loss=0.0079  ent=2.1568  t=607.9m
+update= 7040  steps=7208960  ep_ret=  279.26  succ=1.00  a_loss=-0.0067  c_loss=0.0138  ent=2.1568  t=608.7m
+update= 7050  steps=7219200  ep_ret=  245.21  succ=1.00  a_loss=-0.0080  c_loss=0.0110  ent=2.1568  t=609.4m
+  saved results/models_v2/actor_7050.pt
+update= 7060  steps=7229440  ep_ret=  240.00  succ=1.00  a_loss=-0.0090  c_loss=0.0162  ent=2.1568  t=610.1m
+update= 7070  steps=7239680  ep_ret=  284.28  succ=1.00  a_loss=-0.0088  c_loss=0.0123  ent=2.1568  t=610.9m
+update= 7080  steps=7249920  ep_ret=  272.86  succ=1.00  a_loss=-0.0073  c_loss=0.0231  ent=2.1568  t=611.6m
+update= 7090  steps=7260160  ep_ret=  241.01  succ=1.00  a_loss=-0.0068  c_loss=0.0137  ent=2.1568  t=612.3m
+update= 7100  steps=7270400  ep_ret=  290.04  succ=1.00  a_loss=-0.0086  c_loss=0.0131  ent=2.1568  t=613.1m
+  saved results/models_v2/actor_7100.pt
+update= 7110  steps=7280640  ep_ret=  269.67  succ=1.00  a_loss=-0.0078  c_loss=0.0099  ent=2.1568  t=613.8m
+update= 7120  steps=7290880  ep_ret=  263.78  succ=1.00  a_loss=-0.0072  c_loss=0.0077  ent=2.1568  t=614.6m
+update= 7130  steps=7301120  ep_ret=  260.31  succ=1.00  a_loss=-0.0079  c_loss=0.0073  ent=2.1568  t=615.3m
+update= 7140  steps=7311360  ep_ret=  285.57  succ=1.00  a_loss=-0.0085  c_loss=0.0390  ent=2.1568  t=616.0m
+update= 7150  steps=7321600  ep_ret=  294.39  succ=1.00  a_loss=-0.0071  c_loss=0.0063  ent=2.1568  t=616.8m
+  saved results/models_v2/actor_7150.pt
+update= 7160  steps=7331840  ep_ret=  272.11  succ=1.00  a_loss=-0.0048  c_loss=0.0280  ent=2.1568  t=617.5m
+update= 7170  steps=7342080  ep_ret=  280.27  succ=1.00  a_loss=-0.0067  c_loss=0.0158  ent=2.1568  t=618.2m
+update= 7180  steps=7352320  ep_ret=  283.83  succ=1.00  a_loss=-0.0068  c_loss=0.0062  ent=2.1568  t=619.0m
+update= 7190  steps=7362560  ep_ret=  285.56  succ=1.00  a_loss=-0.0069  c_loss=0.0071  ent=2.1568  t=619.7m
+update= 7200  steps=7372800  ep_ret=   51.94  succ=1.00  a_loss=-0.0066  c_loss=0.0115  ent=2.1568  t=620.5m
+  saved results/models_v2/actor_7200.pt
+update= 7210  steps=7383040  ep_ret=  314.34  succ=1.00  a_loss=-0.0079  c_loss=0.0066  ent=2.1568  t=621.2m
+update= 7220  steps=7393280  ep_ret=  290.67  succ=1.00  a_loss=-0.0057  c_loss=0.0069  ent=2.1568  t=621.9m
+update= 7230  steps=7403520  ep_ret=  311.77  succ=1.00  a_loss=-0.0071  c_loss=0.0088  ent=2.1568  t=622.7m
+update= 7240  steps=7413760  ep_ret=  198.21  succ=1.00  a_loss=-0.0072  c_loss=0.0321  ent=2.1568  t=623.4m
+update= 7250  steps=7424000  ep_ret=  304.63  succ=1.00  a_loss=-0.0078  c_loss=0.0050  ent=2.1568  t=624.1m
+  saved results/models_v2/actor_7250.pt
+update= 7260  steps=7434240  ep_ret=  243.73  succ=1.00  a_loss=-0.0065  c_loss=0.0163  ent=2.1568  t=625.0m
+update= 7270  steps=7444480  ep_ret=  304.75  succ=1.00  a_loss=-0.0051  c_loss=0.0086  ent=2.1568  t=626.5m
+update= 7280  steps=7454720  ep_ret=  273.09  succ=0.95  a_loss=-0.0088  c_loss=0.0128  ent=2.1568  t=627.4m
+update= 7290  steps=7464960  ep_ret=  308.54  succ=1.00  a_loss=-0.0073  c_loss=0.0099  ent=2.1568  t=628.1m
+update= 7300  steps=7475200  ep_ret=  302.72  succ=1.00  a_loss=-0.0074  c_loss=0.0068  ent=2.1568  t=628.8m
+  saved results/models_v2/actor_7300.pt
+update= 7310  steps=7485440  ep_ret=  137.53  succ=1.00  a_loss=-0.0075  c_loss=0.0076  ent=2.1568  t=629.6m
+update= 7320  steps=7495680  ep_ret=  303.94  succ=1.00  a_loss=-0.0050  c_loss=0.0056  ent=2.1568  t=630.3m
+update= 7330  steps=7505920  ep_ret=  296.42  succ=1.00  a_loss=-0.0079  c_loss=0.0077  ent=2.1568  t=631.0m
+update= 7340  steps=7516160  ep_ret=  300.92  succ=1.00  a_loss=-0.0087  c_loss=0.0143  ent=2.1568  t=631.8m
+update= 7350  steps=7526400  ep_ret=  279.10  succ=1.00  a_loss=-0.0062  c_loss=0.0085  ent=2.1568  t=632.5m
+  saved results/models_v2/actor_7350.pt
+update= 7360  steps=7536640  ep_ret=  282.42  succ=1.00  a_loss=-0.0075  c_loss=0.0105  ent=2.1568  t=633.2m
+update= 7370  steps=7546880  ep_ret=  216.14  succ=1.00  a_loss=-0.0083  c_loss=0.0107  ent=2.1568  t=634.0m
+update= 7380  steps=7557120  ep_ret=  300.10  succ=1.00  a_loss=-0.0082  c_loss=0.0079  ent=2.1568  t=635.3m
+update= 7390  steps=7567360  ep_ret=  312.74  succ=1.00  a_loss=-0.0057  c_loss=0.0066  ent=2.1568  t=636.2m
+update= 7400  steps=7577600  ep_ret=  293.27  succ=1.00  a_loss=-0.0078  c_loss=0.0205  ent=2.1568  t=636.9m
+  saved results/models_v2/actor_7400.pt
+update= 7410  steps=7587840  ep_ret=  314.45  succ=1.00  a_loss=-0.0086  c_loss=0.0064  ent=2.1568  t=637.7m
+update= 7420  steps=7598080  ep_ret=  302.31  succ=1.00  a_loss=-0.0060  c_loss=0.0128  ent=2.1568  t=638.4m
+update= 7430  steps=7608320  ep_ret=  279.02  succ=1.00  a_loss=-0.0068  c_loss=0.0080  ent=2.1568  t=639.1m
+update= 7440  steps=7618560  ep_ret=  309.80  succ=1.00  a_loss=-0.0066  c_loss=0.0088  ent=2.1568  t=639.9m
+update= 7450  steps=7628800  ep_ret=  256.22  succ=1.00  a_loss=-0.0054  c_loss=0.0078  ent=2.1568  t=640.6m
+  saved results/models_v2/actor_7450.pt
+update= 7460  steps=7639040  ep_ret=  292.24  succ=1.00  a_loss=-0.0075  c_loss=0.0082  ent=2.1568  t=641.3m
+update= 7470  steps=7649280  ep_ret=  308.83  succ=1.00  a_loss=-0.0045  c_loss=0.0141  ent=2.1568  t=642.1m
+update= 7480  steps=7659520  ep_ret=  318.76  succ=1.00  a_loss=-0.0066  c_loss=0.0107  ent=2.1568  t=642.8m
+update= 7490  steps=7669760  ep_ret=  282.27  succ=1.00  a_loss=-0.0067  c_loss=0.0077  ent=2.1568  t=643.5m
+update= 7500  steps=7680000  ep_ret=  292.93  succ=1.00  a_loss=-0.0065  c_loss=0.0141  ent=2.1568  t=644.2m
+  saved results/models_v2/actor_7500.pt
+update= 7510  steps=7690240  ep_ret=  301.53  succ=1.00  a_loss=-0.0082  c_loss=0.0121  ent=2.1568  t=645.0m
+update= 7520  steps=7700480  ep_ret=  301.10  succ=1.00  a_loss=-0.0065  c_loss=0.0044  ent=2.1568  t=645.7m
+update= 7530  steps=7710720  ep_ret=  302.83  succ=1.00  a_loss=-0.0099  c_loss=0.0110  ent=2.1568  t=646.4m
+update= 7540  steps=7720960  ep_ret=  296.98  succ=1.00  a_loss=-0.0093  c_loss=0.0094  ent=2.1568  t=647.2m
+update= 7550  steps=7731200  ep_ret=  283.08  succ=1.00  a_loss=-0.0028  c_loss=0.0060  ent=2.1568  t=647.9m
+  saved results/models_v2/actor_7550.pt
+update= 7560  steps=7741440  ep_ret=  324.30  succ=1.00  a_loss=-0.0056  c_loss=0.0054  ent=2.1568  t=648.6m
+update= 7570  steps=7751680  ep_ret=  300.76  succ=1.00  a_loss=-0.0049  c_loss=0.0069  ent=2.1568  t=649.4m
+update= 7580  steps=7761920  ep_ret=  268.62  succ=1.00  a_loss=-0.0057  c_loss=0.0163  ent=2.1568  t=650.1m
+update= 7590  steps=7772160  ep_ret=  270.38  succ=1.00  a_loss=-0.0067  c_loss=0.0083  ent=2.1568  t=650.8m
+update= 7600  steps=7782400  ep_ret=  289.15  succ=1.00  a_loss=-0.0063  c_loss=0.0055  ent=2.1568  t=651.5m
+  saved results/models_v2/actor_7600.pt
+update= 7610  steps=7792640  ep_ret=  310.18  succ=1.00  a_loss=-0.0078  c_loss=0.0095  ent=2.1568  t=652.3m
+update= 7620  steps=7802880  ep_ret=  237.49  succ=1.00  a_loss=-0.0056  c_loss=0.0660  ent=2.1568  t=653.1m
+update= 7630  steps=7813120  ep_ret=  286.70  succ=1.00  a_loss=-0.0050  c_loss=0.0061  ent=2.1568  t=654.3m
+update= 7640  steps=7823360  ep_ret=  290.13  succ=1.00  a_loss=-0.0083  c_loss=0.0499  ent=2.1568  t=655.3m
+update= 7650  steps=7833600  ep_ret=  287.87  succ=1.00  a_loss=-0.0087  c_loss=0.0111  ent=2.1568  t=656.1m
+  saved results/models_v2/actor_7650.pt
+update= 7660  steps=7843840  ep_ret=  274.35  succ=1.00  a_loss=-0.0072  c_loss=0.0060  ent=2.1568  t=656.8m
+update= 7670  steps=7854080  ep_ret=  257.14  succ=0.95  a_loss=-0.0061  c_loss=0.0181  ent=2.1568  t=657.5m
+update= 7680  steps=7864320  ep_ret=  145.34  succ=1.00  a_loss=-0.0052  c_loss=0.0081  ent=2.1568  t=658.6m
+update= 7690  steps=7874560  ep_ret=  275.15  succ=1.00  a_loss=-0.0065  c_loss=0.0051  ent=2.1568  t=659.8m
+update= 7700  steps=7884800  ep_ret=  300.59  succ=1.00  a_loss=-0.0076  c_loss=0.0112  ent=2.1568  t=661.0m
+  saved results/models_v2/actor_7700.pt
+update= 7710  steps=7895040  ep_ret=  228.32  succ=1.00  a_loss=-0.0041  c_loss=0.0044  ent=2.1568  t=662.0m
+update= 7720  steps=7905280  ep_ret=  298.15  succ=1.00  a_loss=-0.0076  c_loss=0.0097  ent=2.1568  t=662.8m
+update= 7730  steps=7915520  ep_ret=  304.37  succ=1.00  a_loss=-0.0070  c_loss=0.0076  ent=2.1568  t=663.5m
+update= 7740  steps=7925760  ep_ret=  312.48  succ=1.00  a_loss=-0.0054  c_loss=0.0071  ent=2.1568  t=664.2m
+update= 7750  steps=7936000  ep_ret=  267.78  succ=1.00  a_loss=-0.0079  c_loss=0.0081  ent=2.1568  t=665.0m
+  saved results/models_v2/actor_7750.pt
+update= 7760  steps=7946240  ep_ret=  300.03  succ=1.00  a_loss=-0.0054  c_loss=0.0102  ent=2.1568  t=665.7m
+update= 7770  steps=7956480  ep_ret=  284.35  succ=1.00  a_loss=-0.0063  c_loss=0.0086  ent=2.1568  t=666.4m
+update= 7780  steps=7966720  ep_ret=  252.46  succ=1.00  a_loss=-0.0056  c_loss=0.0089  ent=2.1568  t=667.2m
+update= 7790  steps=7976960  ep_ret=  296.32  succ=1.00  a_loss=-0.0068  c_loss=0.0077  ent=2.1568  t=667.9m
+update= 7800  steps=7987200  ep_ret=  305.63  succ=1.00  a_loss=-0.0055  c_loss=0.0112  ent=2.1568  t=668.6m
+  saved results/models_v2/actor_7800.pt
+update= 7810  steps=7997440  ep_ret=  288.90  succ=1.00  a_loss=-0.0058  c_loss=0.0050  ent=2.1568  t=669.4m
+update= 7820  steps=8007680  ep_ret=  249.63  succ=1.00  a_loss=-0.0062  c_loss=0.0095  ent=2.1568  t=670.1m
+update= 7830  steps=8017920  ep_ret=  266.70  succ=0.95  a_loss=-0.0063  c_loss=0.0092  ent=2.1568  t=670.8m
+update= 7840  steps=8028160  ep_ret=  250.05  succ=0.95  a_loss=-0.0044  c_loss=0.0070  ent=2.1568  t=671.6m
+update= 7850  steps=8038400  ep_ret=  309.93  succ=1.00  a_loss=-0.0078  c_loss=0.0063  ent=2.1568  t=672.4m
+  saved results/models_v2/actor_7850.pt
+update= 7860  steps=8048640  ep_ret=  216.44  succ=1.00  a_loss=-0.0072  c_loss=0.0074  ent=2.1568  t=673.1m
+update= 7870  steps=8058880  ep_ret=  311.66  succ=1.00  a_loss=-0.0050  c_loss=0.0086  ent=2.1568  t=673.9m
+update= 7880  steps=8069120  ep_ret=  287.66  succ=0.95  a_loss=-0.0044  c_loss=0.0074  ent=2.1568  t=674.7m
+update= 7890  steps=8079360  ep_ret=  279.16  succ=1.00  a_loss=-0.0059  c_loss=0.0192  ent=2.1568  t=675.5m
+update= 7900  steps=8089600  ep_ret=  253.06  succ=1.00  a_loss=-0.0039  c_loss=0.0097  ent=2.1568  t=676.3m
+  saved results/models_v2/actor_7900.pt
+update= 7910  steps=8099840  ep_ret=  298.62  succ=1.00  a_loss=-0.0047  c_loss=0.0315  ent=2.1568  t=677.1m
+update= 7920  steps=8110080  ep_ret=  280.15  succ=1.00  a_loss=-0.0075  c_loss=0.0102  ent=2.1568  t=677.8m
+update= 7930  steps=8120320  ep_ret=  310.66  succ=1.00  a_loss=-0.0065  c_loss=0.0114  ent=2.1568  t=678.6m
+update= 7940  steps=8130560  ep_ret=  306.70  succ=1.00  a_loss=-0.0078  c_loss=0.0100  ent=2.1568  t=679.4m
+update= 7950  steps=8140800  ep_ret=  266.87  succ=1.00  a_loss=-0.0053  c_loss=0.0061  ent=2.1568  t=680.2m
+  saved results/models_v2/actor_7950.pt
+update= 7960  steps=8151040  ep_ret=  293.80  succ=1.00  a_loss=-0.0092  c_loss=0.0065  ent=2.1568  t=681.0m
+update= 7970  steps=8161280  ep_ret=  296.97  succ=1.00  a_loss=-0.0056  c_loss=0.0048  ent=2.1568  t=681.8m
+update= 7980  steps=8171520  ep_ret=  295.80  succ=1.00  a_loss=-0.0054  c_loss=0.0100  ent=2.1568  t=682.5m
+update= 7990  steps=8181760  ep_ret=  297.00  succ=1.00  a_loss=-0.0069  c_loss=0.0438  ent=2.1568  t=683.3m
+update= 8000  steps=8192000  ep_ret=  283.96  succ=1.00  a_loss=-0.0031  c_loss=0.0061  ent=2.1568  t=684.1m
+  saved results/models_v2/actor_8000.pt
+update= 8010  steps=8202240  ep_ret=  301.37  succ=1.00  a_loss=-0.0048  c_loss=0.0064  ent=2.1568  t=684.9m
+update= 8020  steps=8212480  ep_ret=  265.27  succ=1.00  a_loss=-0.0058  c_loss=0.0065  ent=2.1568  t=685.7m
+update= 8030  steps=8222720  ep_ret=  208.28  succ=1.00  a_loss=-0.0047  c_loss=0.0568  ent=2.1568  t=686.5m
+update= 8040  steps=8232960  ep_ret=  244.25  succ=1.00  a_loss=-0.0073  c_loss=0.0693  ent=2.1568  t=687.2m
+update= 8050  steps=8243200  ep_ret=  290.40  succ=1.00  a_loss=-0.0076  c_loss=0.0115  ent=2.1568  t=688.0m
+  saved results/models_v2/actor_8050.pt
+update= 8060  steps=8253440  ep_ret=  280.69  succ=1.00  a_loss=-0.0072  c_loss=0.0141  ent=2.1568  t=688.8m
+update= 8070  steps=8263680  ep_ret=  300.30  succ=1.00  a_loss=-0.0057  c_loss=0.0623  ent=2.1568  t=689.6m
+update= 8080  steps=8273920  ep_ret=  289.93  succ=1.00  a_loss=-0.0036  c_loss=0.0071  ent=2.1568  t=690.3m
+update= 8090  steps=8284160  ep_ret=  296.18  succ=1.00  a_loss=-0.0071  c_loss=0.0102  ent=2.1568  t=691.1m
+update= 8100  steps=8294400  ep_ret=  259.69  succ=1.00  a_loss=-0.0044  c_loss=0.0068  ent=2.1568  t=691.9m
+  saved results/models_v2/actor_8100.pt
+update= 8110  steps=8304640  ep_ret=  280.65  succ=1.00  a_loss=-0.0046  c_loss=0.0112  ent=2.1568  t=692.7m
+update= 8120  steps=8314880  ep_ret=  229.42  succ=1.00  a_loss=-0.0035  c_loss=0.0049  ent=2.1568  t=693.5m
+update= 8130  steps=8325120  ep_ret=  203.84  succ=1.00  a_loss=-0.0040  c_loss=0.0095  ent=2.1568  t=694.3m
+update= 8140  steps=8335360  ep_ret=  316.13  succ=1.00  a_loss=-0.0081  c_loss=0.0074  ent=2.1568  t=695.0m
+update= 8150  steps=8345600  ep_ret=  254.99  succ=1.00  a_loss=-0.0070  c_loss=0.0762  ent=2.1568  t=695.8m
+  saved results/models_v2/actor_8150.pt
+update= 8160  steps=8355840  ep_ret=  233.95  succ=0.95  a_loss=-0.0038  c_loss=0.0063  ent=2.1568  t=696.6m
+update= 8170  steps=8366080  ep_ret=  270.98  succ=0.95  a_loss=-0.0057  c_loss=0.0074  ent=2.1568  t=697.4m
+update= 8180  steps=8376320  ep_ret=  309.92  succ=1.00  a_loss=-0.0043  c_loss=0.0078  ent=2.1568  t=698.2m
+update= 8190  steps=8386560  ep_ret=  301.78  succ=1.00  a_loss=-0.0040  c_loss=0.0065  ent=2.1568  t=699.0m
+update= 8200  steps=8396800  ep_ret=  309.66  succ=1.00  a_loss=-0.0039  c_loss=0.0057  ent=2.1568  t=699.7m
+  saved results/models_v2/actor_8200.pt
+update= 8210  steps=8407040  ep_ret=  307.37  succ=1.00  a_loss=-0.0074  c_loss=0.0085  ent=2.1568  t=700.5m
+update= 8220  steps=8417280  ep_ret=  303.30  succ=1.00  a_loss=-0.0045  c_loss=0.0055  ent=2.1568  t=701.3m
+update= 8230  steps=8427520  ep_ret=  274.90  succ=1.00  a_loss=-0.0053  c_loss=0.0425  ent=2.1568  t=702.1m
+update= 8240  steps=8437760  ep_ret=  200.13  succ=1.00  a_loss=-0.0065  c_loss=0.0057  ent=2.1568  t=702.8m
+update= 8250  steps=8448000  ep_ret=  255.62  succ=1.00  a_loss=-0.0047  c_loss=0.0412  ent=2.1568  t=703.6m
+  saved results/models_v2/actor_8250.pt
+update= 8260  steps=8458240  ep_ret=  197.24  succ=1.00  a_loss=-0.0058  c_loss=0.0085  ent=2.1568  t=704.4m
+update= 8270  steps=8468480  ep_ret=  210.84  succ=1.00  a_loss=-0.0055  c_loss=0.0270  ent=2.1568  t=705.1m
+update= 8280  steps=8478720  ep_ret=  235.88  succ=1.00  a_loss=-0.0058  c_loss=0.0201  ent=2.1568  t=705.9m
+update= 8290  steps=8488960  ep_ret=  244.93  succ=0.95  a_loss=-0.0059  c_loss=0.0078  ent=2.1568  t=706.7m
+update= 8300  steps=8499200  ep_ret=  131.36  succ=0.95  a_loss=-0.0088  c_loss=0.0115  ent=2.1568  t=707.5m
+  saved results/models_v2/actor_8300.pt
+update= 8310  steps=8509440  ep_ret=  292.04  succ=1.00  a_loss=-0.0035  c_loss=0.0070  ent=2.1568  t=708.3m
+update= 8320  steps=8519680  ep_ret=  309.40  succ=1.00  a_loss=-0.0047  c_loss=0.0049  ent=2.1568  t=709.1m
+update= 8330  steps=8529920  ep_ret=  300.81  succ=1.00  a_loss=-0.0038  c_loss=0.0121  ent=2.1568  t=709.9m
+update= 8340  steps=8540160  ep_ret=  217.84  succ=0.90  a_loss=-0.0043  c_loss=0.0623  ent=2.1568  t=710.6m
+update= 8350  steps=8550400  ep_ret=  254.81  succ=1.00  a_loss=-0.0049  c_loss=0.0147  ent=2.1568  t=711.4m
+  saved results/models_v2/actor_8350.pt
+update= 8360  steps=8560640  ep_ret=  297.66  succ=1.00  a_loss=-0.0042  c_loss=0.0155  ent=2.1568  t=712.2m
+update= 8370  steps=8570880  ep_ret=  212.03  succ=0.95  a_loss=-0.0048  c_loss=0.0073  ent=2.1568  t=713.0m
+update= 8380  steps=8581120  ep_ret=  279.68  succ=1.00  a_loss=-0.0047  c_loss=0.0335  ent=2.1568  t=713.8m
+update= 8390  steps=8591360  ep_ret=  310.49  succ=1.00  a_loss=-0.0057  c_loss=0.0068  ent=2.1568  t=714.6m
+update= 8400  steps=8601600  ep_ret=  304.12  succ=1.00  a_loss=-0.0034  c_loss=0.0061  ent=2.1568  t=715.3m
+  saved results/models_v2/actor_8400.pt
+update= 8410  steps=8611840  ep_ret=  254.49  succ=1.00  a_loss=-0.0040  c_loss=0.0070  ent=2.1568  t=716.1m
+update= 8420  steps=8622080  ep_ret=  291.56  succ=1.00  a_loss=-0.0049  c_loss=0.0152  ent=2.1568  t=716.9m
+update= 8430  steps=8632320  ep_ret=  298.36  succ=1.00  a_loss=-0.0034  c_loss=0.0060  ent=2.1568  t=717.7m
+update= 8440  steps=8642560  ep_ret=  290.86  succ=1.00  a_loss=-0.0037  c_loss=0.0072  ent=2.1568  t=718.5m
+update= 8450  steps=8652800  ep_ret=  304.20  succ=1.00  a_loss=-0.0049  c_loss=0.0073  ent=2.1568  t=719.3m
+  saved results/models_v2/actor_8450.pt
+update= 8460  steps=8663040  ep_ret=  299.76  succ=1.00  a_loss=-0.0048  c_loss=0.0088  ent=2.1568  t=720.0m
+update= 8470  steps=8673280  ep_ret=  304.60  succ=1.00  a_loss=-0.0044  c_loss=0.0102  ent=2.1568  t=720.8m
+update= 8480  steps=8683520  ep_ret=  217.60  succ=1.00  a_loss=-0.0045  c_loss=0.0140  ent=2.1568  t=721.6m
+update= 8490  steps=8693760  ep_ret=  315.00  succ=1.00  a_loss=-0.0038  c_loss=0.0060  ent=2.1568  t=722.4m
+update= 8500  steps=8704000  ep_ret=  283.89  succ=1.00  a_loss=-0.0035  c_loss=0.0082  ent=2.1568  t=723.1m
+  saved results/models_v2/actor_8500.pt
+update= 8510  steps=8714240  ep_ret=  306.64  succ=1.00  a_loss=-0.0042  c_loss=0.0057  ent=2.1568  t=723.9m
+update= 8520  steps=8724480  ep_ret=  197.29  succ=1.00  a_loss=-0.0049  c_loss=0.0395  ent=2.1568  t=724.7m
+update= 8530  steps=8734720  ep_ret=  206.07  succ=1.00  a_loss=-0.0040  c_loss=0.0382  ent=2.1568  t=725.5m
+update= 8540  steps=8744960  ep_ret=  281.44  succ=1.00  a_loss=-0.0049  c_loss=0.0053  ent=2.1568  t=726.3m
+update= 8550  steps=8755200  ep_ret=  285.82  succ=1.00  a_loss=-0.0051  c_loss=0.0064  ent=2.1568  t=727.1m
+  saved results/models_v2/actor_8550.pt
+update= 8560  steps=8765440  ep_ret=  218.67  succ=1.00  a_loss=-0.0038  c_loss=0.0101  ent=2.1568  t=727.8m
+update= 8570  steps=8775680  ep_ret=  314.05  succ=1.00  a_loss=-0.0033  c_loss=0.0056  ent=2.1568  t=728.6m
+update= 8580  steps=8785920  ep_ret=  267.53  succ=1.00  a_loss=-0.0039  c_loss=0.0072  ent=2.1568  t=729.4m
+update= 8590  steps=8796160  ep_ret=  308.63  succ=1.00  a_loss=-0.0022  c_loss=0.0044  ent=2.1568  t=730.2m
+update= 8600  steps=8806400  ep_ret=  294.56  succ=1.00  a_loss=-0.0045  c_loss=0.0058  ent=2.1568  t=731.0m
+  saved results/models_v2/actor_8600.pt
+update= 8610  steps=8816640  ep_ret=  323.36  succ=1.00  a_loss=-0.0046  c_loss=0.0061  ent=2.1568  t=731.7m
+update= 8620  steps=8826880  ep_ret=  184.39  succ=1.00  a_loss=-0.0029  c_loss=0.0095  ent=2.1568  t=732.5m
+update= 8630  steps=8837120  ep_ret=  285.39  succ=1.00  a_loss=-0.0038  c_loss=0.0125  ent=2.1568  t=733.3m
+update= 8640  steps=8847360  ep_ret=  276.12  succ=1.00  a_loss=-0.0044  c_loss=0.0099  ent=2.1568  t=734.1m
+update= 8650  steps=8857600  ep_ret=  246.68  succ=1.00  a_loss=-0.0050  c_loss=0.0382  ent=2.1568  t=734.9m
+  saved results/models_v2/actor_8650.pt
+update= 8660  steps=8867840  ep_ret=  269.65  succ=1.00  a_loss=-0.0028  c_loss=0.0059  ent=2.1568  t=735.6m
+update= 8670  steps=8878080  ep_ret=  268.19  succ=1.00  a_loss=-0.0045  c_loss=0.0091  ent=2.1568  t=736.4m
+update= 8680  steps=8888320  ep_ret=  280.03  succ=1.00  a_loss=-0.0036  c_loss=0.0346  ent=2.1568  t=737.2m
+update= 8690  steps=8898560  ep_ret=  191.65  succ=1.00  a_loss=-0.0037  c_loss=0.0063  ent=2.1568  t=738.0m
+update= 8700  steps=8908800  ep_ret=  285.91  succ=1.00  a_loss=-0.0029  c_loss=0.0066  ent=2.1568  t=738.8m
+  saved results/models_v2/actor_8700.pt
+update= 8710  steps=8919040  ep_ret=  210.96  succ=1.00  a_loss=-0.0041  c_loss=0.0069  ent=2.1568  t=739.5m
+update= 8720  steps=8929280  ep_ret=  263.50  succ=1.00  a_loss=0.0121  c_loss=0.0129  ent=2.1568  t=740.3m
+update= 8730  steps=8939520  ep_ret=  244.58  succ=1.00  a_loss=-0.0039  c_loss=0.0154  ent=2.1568  t=741.1m
+update= 8740  steps=8949760  ep_ret=  298.74  succ=1.00  a_loss=-0.0030  c_loss=0.0051  ent=2.1568  t=741.9m
+update= 8750  steps=8960000  ep_ret=  296.64  succ=1.00  a_loss=-0.0024  c_loss=0.0059  ent=2.1568  t=742.6m
+  saved results/models_v2/actor_8750.pt
+update= 8760  steps=8970240  ep_ret=  298.20  succ=1.00  a_loss=-0.0032  c_loss=0.0143  ent=2.1568  t=743.4m
+update= 8770  steps=8980480  ep_ret=  248.74  succ=1.00  a_loss=-0.0020  c_loss=0.0357  ent=2.1568  t=744.2m
+update= 8780  steps=8990720  ep_ret=  300.17  succ=1.00  a_loss=-0.0046  c_loss=0.0047  ent=2.1568  t=745.0m
+update= 8790  steps=9000960  ep_ret=  286.35  succ=1.00  a_loss=-0.0041  c_loss=0.0122  ent=2.1568  t=745.8m
+update= 8800  steps=9011200  ep_ret=  261.15  succ=1.00  a_loss=-0.0027  c_loss=0.0073  ent=2.1568  t=746.5m
+  saved results/models_v2/actor_8800.pt
+update= 8810  steps=9021440  ep_ret=  311.52  succ=1.00  a_loss=-0.0032  c_loss=0.0075  ent=2.1568  t=747.3m
+update= 8820  steps=9031680  ep_ret=  229.33  succ=1.00  a_loss=-0.0051  c_loss=0.0082  ent=2.1568  t=748.1m
+update= 8830  steps=9041920  ep_ret=  310.23  succ=1.00  a_loss=-0.0030  c_loss=0.0054  ent=2.1568  t=748.9m
+update= 8840  steps=9052160  ep_ret=  300.59  succ=1.00  a_loss=-0.0032  c_loss=0.0298  ent=2.1568  t=749.7m
+update= 8850  steps=9062400  ep_ret=  282.01  succ=1.00  a_loss=-0.0027  c_loss=0.0087  ent=2.1568  t=750.5m
+  saved results/models_v2/actor_8850.pt
+update= 8860  steps=9072640  ep_ret=  211.34  succ=0.95  a_loss=-0.0040  c_loss=0.0065  ent=2.1568  t=751.3m
+update= 8870  steps=9082880  ep_ret=  177.76  succ=0.95  a_loss=-0.0024  c_loss=0.0574  ent=2.1568  t=752.0m
+update= 8880  steps=9093120  ep_ret=  231.50  succ=1.00  a_loss=-0.0034  c_loss=0.0624  ent=2.1568  t=752.8m
+update= 8890  steps=9103360  ep_ret=  304.45  succ=1.00  a_loss=-0.0034  c_loss=0.0175  ent=2.1568  t=753.6m
+update= 8900  steps=9113600  ep_ret=  312.24  succ=1.00  a_loss=-0.0028  c_loss=0.0066  ent=2.1568  t=754.4m
+  saved results/models_v2/actor_8900.pt
+update= 8910  steps=9123840  ep_ret=  285.24  succ=1.00  a_loss=-0.0019  c_loss=0.0085  ent=2.1568  t=755.2m
+update= 8920  steps=9134080  ep_ret=  264.04  succ=1.00  a_loss=-0.0031  c_loss=0.0109  ent=2.1568  t=756.0m
+update= 8930  steps=9144320  ep_ret=  285.80  succ=1.00  a_loss=-0.0044  c_loss=0.0095  ent=2.1568  t=756.8m
+update= 8940  steps=9154560  ep_ret=  211.68  succ=1.00  a_loss=-0.0020  c_loss=0.0045  ent=2.1568  t=757.6m
+update= 8950  steps=9164800  ep_ret=  271.97  succ=1.00  a_loss=-0.0028  c_loss=0.0070  ent=2.1568  t=758.3m
+  saved results/models_v2/actor_8950.pt
+update= 8960  steps=9175040  ep_ret=  153.27  succ=1.00  a_loss=-0.0027  c_loss=0.0073  ent=2.1568  t=759.1m
+update= 8970  steps=9185280  ep_ret=  162.45  succ=0.95  a_loss=-0.0042  c_loss=0.0092  ent=2.1568  t=759.9m
+update= 8980  steps=9195520  ep_ret=  294.19  succ=1.00  a_loss=-0.0041  c_loss=0.0115  ent=2.1568  t=760.7m
+update= 8990  steps=9205760  ep_ret=  261.05  succ=1.00  a_loss=-0.0028  c_loss=0.0108  ent=2.1568  t=761.5m
+update= 9000  steps=9216000  ep_ret=  264.25  succ=1.00  a_loss=-0.0038  c_loss=0.0207  ent=2.1568  t=762.3m
+  saved results/models_v2/actor_9000.pt
+update= 9010  steps=9226240  ep_ret=  306.69  succ=1.00  a_loss=-0.0022  c_loss=0.0056  ent=2.1568  t=763.1m
+update= 9020  steps=9236480  ep_ret=  223.40  succ=0.95  a_loss=-0.0033  c_loss=0.0415  ent=2.1568  t=763.9m
+update= 9030  steps=9246720  ep_ret=  291.96  succ=1.00  a_loss=-0.0030  c_loss=0.0178  ent=2.1568  t=764.7m
+update= 9040  steps=9256960  ep_ret=  234.94  succ=1.00  a_loss=-0.0024  c_loss=0.0081  ent=2.1568  t=765.4m
+update= 9050  steps=9267200  ep_ret=  290.49  succ=1.00  a_loss=-0.0026  c_loss=0.0045  ent=2.1568  t=766.2m
+  saved results/models_v2/actor_9050.pt
+update= 9060  steps=9277440  ep_ret=  292.27  succ=1.00  a_loss=-0.0031  c_loss=0.0142  ent=2.1568  t=767.0m
+update= 9070  steps=9287680  ep_ret=  250.62  succ=1.00  a_loss=-0.0030  c_loss=0.0054  ent=2.1568  t=767.8m
+update= 9080  steps=9297920  ep_ret=  254.14  succ=1.00  a_loss=-0.0030  c_loss=0.0323  ent=2.1568  t=768.6m
+update= 9090  steps=9308160  ep_ret=  310.80  succ=1.00  a_loss=-0.0030  c_loss=0.0410  ent=2.1568  t=769.3m
+update= 9100  steps=9318400  ep_ret=  322.08  succ=1.00  a_loss=-0.0022  c_loss=0.0122  ent=2.1568  t=770.1m
+  saved results/models_v2/actor_9100.pt
+update= 9110  steps=9328640  ep_ret=  304.53  succ=1.00  a_loss=-0.0017  c_loss=0.0046  ent=2.1568  t=770.9m
+update= 9120  steps=9338880  ep_ret=  270.04  succ=1.00  a_loss=-0.0016  c_loss=0.0126  ent=2.1568  t=771.7m
+update= 9130  steps=9349120  ep_ret=  276.57  succ=1.00  a_loss=-0.0015  c_loss=0.0649  ent=2.1568  t=772.5m
+update= 9140  steps=9359360  ep_ret=  304.02  succ=1.00  a_loss=-0.0012  c_loss=0.0060  ent=2.1568  t=773.3m
+update= 9150  steps=9369600  ep_ret=  205.36  succ=1.00  a_loss=-0.0035  c_loss=0.1653  ent=2.1568  t=774.0m
+  saved results/models_v2/actor_9150.pt
+update= 9160  steps=9379840  ep_ret=  263.52  succ=0.95  a_loss=-0.0023  c_loss=0.0045  ent=2.1568  t=774.8m
+update= 9170  steps=9390080  ep_ret=  310.79  succ=1.00  a_loss=-0.0023  c_loss=0.0153  ent=2.1568  t=775.6m
+update= 9180  steps=9400320  ep_ret=  289.05  succ=1.00  a_loss=-0.0014  c_loss=0.0101  ent=2.1568  t=776.4m
+update= 9190  steps=9410560  ep_ret=  265.53  succ=1.00  a_loss=-0.0013  c_loss=0.0050  ent=2.1568  t=777.1m
+update= 9200  steps=9420800  ep_ret=  297.49  succ=1.00  a_loss=-0.0015  c_loss=0.0063  ent=2.1568  t=777.9m
+  saved results/models_v2/actor_9200.pt
+update= 9210  steps=9431040  ep_ret=  292.98  succ=1.00  a_loss=-0.0027  c_loss=0.0285  ent=2.1568  t=778.7m
+update= 9220  steps=9441280  ep_ret=  313.16  succ=1.00  a_loss=-0.0031  c_loss=0.0080  ent=2.1568  t=779.5m
+update= 9230  steps=9451520  ep_ret=  307.63  succ=1.00  a_loss=-0.0027  c_loss=0.0062  ent=2.1568  t=780.3m
+update= 9240  steps=9461760  ep_ret=  280.65  succ=1.00  a_loss=-0.0019  c_loss=0.0076  ent=2.1568  t=781.1m
+update= 9250  steps=9472000  ep_ret=  209.04  succ=1.00  a_loss=-0.0022  c_loss=0.0185  ent=2.1568  t=781.9m
+  saved results/models_v2/actor_9250.pt
+update= 9260  steps=9482240  ep_ret=  305.22  succ=1.00  a_loss=-0.0019  c_loss=0.0105  ent=2.1568  t=782.6m
+update= 9270  steps=9492480  ep_ret=  314.96  succ=1.00  a_loss=-0.0021  c_loss=0.0060  ent=2.1568  t=783.4m
+update= 9280  steps=9502720  ep_ret=  290.75  succ=1.00  a_loss=-0.0014  c_loss=0.0094  ent=2.1568  t=784.2m
+update= 9290  steps=9512960  ep_ret=  295.67  succ=1.00  a_loss=-0.0026  c_loss=0.0311  ent=2.1568  t=785.0m
+update= 9300  steps=9523200  ep_ret=  242.78  succ=1.00  a_loss=-0.0027  c_loss=0.0116  ent=2.1568  t=785.8m
+  saved results/models_v2/actor_9300.pt
+update= 9310  steps=9533440  ep_ret=  293.49  succ=1.00  a_loss=-0.0018  c_loss=0.0070  ent=2.1568  t=786.5m
+update= 9320  steps=9543680  ep_ret=  294.34  succ=1.00  a_loss=-0.0013  c_loss=0.0052  ent=2.1568  t=787.3m
+update= 9330  steps=9553920  ep_ret=  312.91  succ=1.00  a_loss=-0.0011  c_loss=0.0058  ent=2.1568  t=788.1m
+update= 9340  steps=9564160  ep_ret=  130.30  succ=1.00  a_loss=-0.0018  c_loss=0.0113  ent=2.1568  t=788.9m
+update= 9350  steps=9574400  ep_ret=  307.46  succ=1.00  a_loss=-0.0013  c_loss=0.0066  ent=2.1568  t=789.6m
+  saved results/models_v2/actor_9350.pt
+update= 9360  steps=9584640  ep_ret=  298.26  succ=1.00  a_loss=-0.0020  c_loss=0.0137  ent=2.1568  t=790.4m
+update= 9370  steps=9594880  ep_ret=  261.85  succ=1.00  a_loss=-0.0013  c_loss=0.0062  ent=2.1568  t=791.2m
+update= 9380  steps=9605120  ep_ret=  293.87  succ=1.00  a_loss=-0.0006  c_loss=0.0042  ent=2.1568  t=792.0m
+update= 9390  steps=9615360  ep_ret=  281.46  succ=1.00  a_loss=-0.0012  c_loss=0.0056  ent=2.1568  t=792.8m
+update= 9400  steps=9625600  ep_ret=  175.15  succ=1.00  a_loss=-0.0019  c_loss=0.0138  ent=2.1568  t=793.5m
+  saved results/models_v2/actor_9400.pt
+update= 9410  steps=9635840  ep_ret=  163.73  succ=1.00  a_loss=-0.0017  c_loss=0.0437  ent=2.1568  t=794.3m
+update= 9420  steps=9646080  ep_ret=  298.20  succ=1.00  a_loss=-0.0014  c_loss=0.0073  ent=2.1568  t=795.1m
+update= 9430  steps=9656320  ep_ret=  292.50  succ=1.00  a_loss=-0.0010  c_loss=0.0077  ent=2.1568  t=795.8m
+update= 9440  steps=9666560  ep_ret=  281.03  succ=1.00  a_loss=-0.0011  c_loss=0.0068  ent=2.1568  t=796.6m
+update= 9450  steps=9676800  ep_ret=  285.36  succ=1.00  a_loss=-0.0011  c_loss=0.0122  ent=2.1568  t=797.4m
+  saved results/models_v2/actor_9450.pt
+update= 9460  steps=9687040  ep_ret=  265.22  succ=1.00  a_loss=-0.0017  c_loss=0.0070  ent=2.1568  t=798.2m
+update= 9470  steps=9697280  ep_ret=  252.16  succ=1.00  a_loss=-0.0015  c_loss=0.0053  ent=2.1568  t=798.9m
+update= 9480  steps=9707520  ep_ret=  311.80  succ=1.00  a_loss=-0.0020  c_loss=0.0045  ent=2.1568  t=799.7m
+update= 9490  steps=9717760  ep_ret=  247.79  succ=1.00  a_loss=-0.0009  c_loss=0.0611  ent=2.1568  t=800.5m
+update= 9500  steps=9728000  ep_ret=  241.10  succ=1.00  a_loss=-0.0011  c_loss=0.0050  ent=2.1568  t=801.3m
+  saved results/models_v2/actor_9500.pt
+update= 9510  steps=9738240  ep_ret=  274.51  succ=1.00  a_loss=-0.0014  c_loss=0.0725  ent=2.1568  t=802.1m
+update= 9520  steps=9748480  ep_ret=  210.52  succ=1.00  a_loss=-0.0009  c_loss=0.0543  ent=2.1568  t=802.8m
+update= 9530  steps=9758720  ep_ret=  256.78  succ=1.00  a_loss=-0.0009  c_loss=0.0075  ent=2.1568  t=803.6m
+update= 9540  steps=9768960  ep_ret=  270.76  succ=1.00  a_loss=-0.0010  c_loss=0.0282  ent=2.1568  t=804.4m
+update= 9550  steps=9779200  ep_ret=  302.61  succ=1.00  a_loss=-0.0009  c_loss=0.0073  ent=2.1568  t=805.2m
+  saved results/models_v2/actor_9550.pt
+update= 9560  steps=9789440  ep_ret=  264.43  succ=1.00  a_loss=-0.0010  c_loss=0.0048  ent=2.1568  t=805.9m
+update= 9570  steps=9799680  ep_ret=  288.07  succ=1.00  a_loss=-0.0004  c_loss=0.0081  ent=2.1568  t=806.7m
+update= 9580  steps=9809920  ep_ret=  221.31  succ=1.00  a_loss=-0.0008  c_loss=0.0044  ent=2.1568  t=807.5m
+update= 9590  steps=9820160  ep_ret=  202.11  succ=1.00  a_loss=-0.0010  c_loss=0.0084  ent=2.1568  t=808.3m
+update= 9600  steps=9830400  ep_ret=  315.19  succ=1.00  a_loss=-0.0004  c_loss=0.0065  ent=2.1568  t=809.0m
+  saved results/models_v2/actor_9600.pt
+update= 9610  steps=9840640  ep_ret=  315.36  succ=1.00  a_loss=-0.0003  c_loss=0.0069  ent=2.1568  t=809.8m
+update= 9620  steps=9850880  ep_ret=  264.30  succ=1.00  a_loss=-0.0002  c_loss=0.0089  ent=2.1568  t=810.6m
+update= 9630  steps=9861120  ep_ret=  272.39  succ=1.00  a_loss=-0.0004  c_loss=0.0069  ent=2.1568  t=811.4m
+update= 9640  steps=9871360  ep_ret=  282.73  succ=1.00  a_loss=-0.0005  c_loss=0.0251  ent=2.1568  t=812.1m
+update= 9650  steps=9881600  ep_ret=  298.85  succ=1.00  a_loss=-0.0005  c_loss=0.0105  ent=2.1568  t=812.9m
+  saved results/models_v2/actor_9650.pt
+update= 9660  steps=9891840  ep_ret=  285.58  succ=1.00  a_loss=-0.0003  c_loss=0.0142  ent=2.1568  t=813.7m
+update= 9670  steps=9902080  ep_ret=  290.11  succ=1.00  a_loss=-0.0003  c_loss=0.0136  ent=2.1568  t=814.4m
+update= 9680  steps=9912320  ep_ret=  268.33  succ=1.00  a_loss=-0.0002  c_loss=0.0091  ent=2.1568  t=815.2m
+update= 9690  steps=9922560  ep_ret=  231.88  succ=1.00  a_loss=-0.0002  c_loss=0.0195  ent=2.1568  t=816.0m
+update= 9700  steps=9932800  ep_ret=  265.90  succ=1.00  a_loss=-0.0002  c_loss=0.0060  ent=2.1568  t=816.8m
+  saved results/models_v2/actor_9700.pt
+update= 9710  steps=9943040  ep_ret=  306.31  succ=1.00  a_loss=-0.0002  c_loss=0.0274  ent=2.1568  t=817.6m
+update= 9720  steps=9953280  ep_ret=  255.14  succ=1.00  a_loss=-0.0003  c_loss=0.0134  ent=2.1568  t=818.4m
+update= 9730  steps=9963520  ep_ret=  313.05  succ=1.00  a_loss=-0.0001  c_loss=0.0062  ent=2.1568  t=819.1m
+update= 9740  steps=9973760  ep_ret=  274.88  succ=1.00  a_loss=-0.0002  c_loss=0.0160  ent=2.1568  t=819.9m
+update= 9750  steps=9984000  ep_ret=  261.98  succ=1.00  a_loss=-0.0001  c_loss=0.0123  ent=2.1568  t=820.7m
+  saved results/models_v2/actor_9750.pt
+update= 9760  steps=9994240  ep_ret=  217.75  succ=1.00  a_loss=-0.0000  c_loss=0.0065  ent=2.1568  t=821.5m
+Training complete.

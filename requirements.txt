@@ -1,0 +1,18 @@
+# Multi-Drone MAPPO + MPC — runtime dependencies
+#
+# Python: 3.10 or newer is recommended.
+# Install with:
+#   pip install -r requirements.txt
+#
+# `gym-pybullet-drones` is the quadrotor simulator the env wraps. The PyPI
+# package name is `gym-pybullet-drones`; the import path is
+# `gym_pybullet_drones`. If installation fails from PyPI, install it from
+# source: https://github.com/utiasDSL/gym-pybullet-drones
+
+numpy>=1.24
+torch>=2.0
+pybullet>=3.2.5
+gym-pybullet-drones>=2.0
+casadi>=3.6
+matplotlib>=3.7
+pandas>=2.0
