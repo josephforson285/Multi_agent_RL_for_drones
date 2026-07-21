@@ -28,6 +28,19 @@ across 1000-episode evaluations. With the MPC safety filter active, drone–dron
 collisions are eliminated (0.0 %) and drone–obstacle contacts are nearly halved
 (31.3 % → 17.3 %) at a small efficiency cost.
 
+## Visual demo
+
+The PyBullet demo renders the drones, cylindrical obstacles, and goal markers
+used during evaluation. These screenshots come from the `mappo_mpc` demo.
+
+![Two drones navigating a four-obstacle PyBullet scene](mappo_mpc/screenshots/drones_obs.png)
+
+_Two-drone navigation scene with four cylindrical obstacles._
+
+![Close-up of the two-drone formation](mappo_mpc/screenshots/drone_image.png)
+
+_Close-up of the Crazyflie-class drones during simulation._
+
 ---
 
 ## Repository layout
