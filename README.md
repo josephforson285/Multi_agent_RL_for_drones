@@ -50,8 +50,7 @@ evaluate.py            # Headless evaluation over N episodes
 train_mappo.py         # MAPPO training script (CTDE)
 drone_mpc.py           # Per-drone MPC safety filter (CasADi + IPOPT)
 env_pybullet.py        # DroneSwarmEnv wrapping gym-pybullet-drones
-plot_trajectories.py   # Render trajectory maps for individual episodes
-models_v2/             # Trained policy checkpoint + training CSV
+models_v2/             # Trained policy checkpoint, training CSV and log
 ```
 
 ---
@@ -156,7 +155,7 @@ Results are written to `results/eval_per_episode.csv`.
 ## Re-train the policy
 
 The trained policy is checked in (`models_v2/actor_final.pt`). To train from
-scratch (≈10 hours on a CPU; faster on a GPU):
+scratch (the saved run took about 13.7 hours for 10 million steps):
 
 ```bash
 cd mappo_mpc
